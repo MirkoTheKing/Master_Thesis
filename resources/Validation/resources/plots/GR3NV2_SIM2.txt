@@ -1,0 +1,17 @@
+[Dot2Uppaal] (INFO)	Starting SHA .dot file parsing...
+[Dot2Uppaal] (DEBUG)	Found 10 locations.
+[Dot2Uppaal] (DEBUG)	Found 9 edges.
+[Dot2Uppaal] (INFO)	SHA correctly generated.
+[Dot2Uppaal] (INFO)	Starting Uppaal model generation...
+[Dot2Uppaal] (INFO)	Replacing first W_OFF with W_ON (required for __init__ transition)
+[Dot2Uppaal] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[Dot2Uppaal] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[Dot2Uppaal] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[Dot2Uppaal] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[Dot2Uppaal] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[Dot2Uppaal] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[Dot2Uppaal] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[Dot2Uppaal] (INFO)	Uppaal model successfully created.
+[Dot2Uppaal] (INFO)	Uppaal query file successfully created.
+[Dot2Uppaal] (INFO)	Uppaal model successfully created.
+[Dot2Uppaal] (INFO)	Done.

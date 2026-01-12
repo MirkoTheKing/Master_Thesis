@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE nta PUBLIC '-//Uppaal Team//DTD Flat System 1.6//EN' 'http://www.it.uu.se/research/group/darts/uppaal/flat-1_6.dtd'>
+<nta>
+	<declaration>
+// Global declarations for GR3N Bearing Temperature SHA
+// Learned from traces using SHA learning algorithm
+
+// Event channels for GR3N case study
+broadcast chan W_ON;
+broadcast chan W_OFF;
+broadcast chan a__0_100;
+broadcast chan a__100_200;
+broadcast chan a__200_300;
+broadcast chan a__300_plus;
+
+clock t;  // Global time
+
+// Learned distribution parameters [mean, std dev]
+// These will be filled by SHA2Uppaal_validation.py
+const int N_DISTR = **N_DISTR**;
+**DISTR_DECL**
+
+const double PI = 3.1415926535;
+
+// Random number generation - Gaussian distribution (Box-Muller transform)
+double stdNormal() {
+    // Standard normal distribution N(0,1)
+    return sqrt(-2*ln(1-random(1))) * cos(2*PI*random(1));
+}
+
+double Normal(double mean, double stdDev) {
+    // Gaussian distribution N(mean, stdDev^2)
+    return mean + stdDev * stdNormal();
+}
+
+// Flow functions for temperature evolution
+**FLOW_FUNCTIONS**
+
+// Timed Trace Data for Validation
+const int N_E = **N_EVENTS**;
+const int TRACE[N_E] = **TRACE**;
+const double TIMES[N_E] = **TIMES**;
+const int TAU = **TIME_BOUND**;
+
+	</declaration>
+	<template>
+		<name>Program</name>
+		<declaration>clock x;
+double T = 0.0;
+int next_i = -1;
+int next_e = -1;
+
+void get_next() {
+    next_i++;
+    if(next_i &gt;= N_E) return;
+    next_e = TRACE[next_i];
+    T = TIMES[next_i];
+}
+		</declaration>
+		<location id="id0" x="200" y="0">
+			<name x="190" y="-30">working</name>
+			<label kind="invariant" x="190" y="10">x &lt;= T</label>
+		</location>
+		<location id="id1" x="0" y="0">
+			<name x="-10" y="-30">_init_</name>
+			<committed/>
+		</location>
+		<location id="id2" x="400" y="0">
+			<name x="390" y="-30">COMPLETE</name>
+		</location>
+		<init ref="id1"/>
+		<transition>
+			<source ref="id1"/>
+			<target ref="id0"/>
+			<label kind="assignment" x="50" y="0">x=0, get_next()</label>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="50">x &gt;= T &amp;&amp; next_e == 0</label>
+			<label kind="synchronisation" x="200" y="65">W_ON!</label>
+			<label kind="assignment" x="200" y="80">x=0, get_next()</label>
+			<nail x="250" y="50"/>
+			<nail x="150" y="50"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="100">x &gt;= T &amp;&amp; next_e == 1</label>
+			<label kind="synchronisation" x="200" y="115">W_OFF!</label>
+			<label kind="assignment" x="200" y="130">x=0, get_next()</label>
+			<nail x="260" y="80"/>
+			<nail x="140" y="80"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="150">x &gt;= T &amp;&amp; next_e == 2</label>
+			<label kind="synchronisation" x="200" y="165">a__0_100!</label>
+			<label kind="assignment" x="200" y="180">x=0, get_next()</label>
+			<nail x="270" y="110"/>
+			<nail x="130" y="110"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="200">x &gt;= T &amp;&amp; next_e == 3</label>
+			<label kind="synchronisation" x="200" y="215">a__100_200!</label>
+			<label kind="assignment" x="200" y="230">x=0, get_next()</label>
+			<nail x="280" y="140"/>
+			<nail x="120" y="140"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="250">x &gt;= T &amp;&amp; next_e == 4</label>
+			<label kind="synchronisation" x="200" y="265">a__200_300!</label>
+			<label kind="assignment" x="200" y="280">x=0, get_next()</label>
+			<nail x="290" y="170"/>
+			<nail x="110" y="170"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="300">x &gt;= T &amp;&amp; next_e == 5</label>
+			<label kind="synchronisation" x="200" y="315">a__300_plus!</label>
+			<label kind="assignment" x="200" y="330">x=0, get_next()</label>
+			<nail x="300" y="200"/>
+			<nail x="100" y="200"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id2"/>
+			<label kind="guard" x="250" y="-20">next_i &gt;= N_E</label>
+		</transition>
+	</template>
+**MACHINE**
+<system>
+// System instantiation for GR3N validation
+p_1 = Program();
+m_1 = BearingTemperature();
+
+system p_1, m_1;
+	</system>
+	<queries>
+		<query>
+			<formula>Pr[&lt;=TAU](&lt;&gt; p_1.next_i == N_E)</formula>
+			<comment>SMC: Probability that all events are processed</comment>
+		</query>
+		<query>
+			<formula>simulate [&lt;=TAU] {m_1.Temp}</formula>
+			<comment>SMC: Simulate bearing temperature evolution</comment>
+		</query>
+	</queries>
+</nta>

@@ -1,0 +1,1 @@
+simulate [<=TAU] {m_1.Temp}

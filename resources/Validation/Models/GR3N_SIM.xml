@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE nta PUBLIC '-//Uppaal Team//DTD Flat System 1.6//EN' 'http://www.it.uu.se/research/group/darts/uppaal/flat-1_6.dtd'>
+<nta>
+	<declaration>
+// Global declarations for GR3N Bearing Temperature SHA
+// Learned from traces using SHA learning algorithm
+
+// Event channels for GR3N case study
+broadcast chan W_ON;
+broadcast chan W_OFF;
+broadcast chan a__0_100;
+broadcast chan a__100_200;
+broadcast chan a__200_300;
+broadcast chan a__300_plus;
+
+clock t;  // Global time
+
+// Learned distribution parameters [mean, std dev]
+// These will be filled by SHA2Uppaal_validation.py
+const int N_DISTR = 4;
+const double D_0[2] = {18.560714003018877, 0.0};
+const double D_1[2] = {19.654376985, 0.7229011129151655};
+const double D_2[2] = {1.5580584601152907, 0.0};
+const double D_3[2] = {5.302708304788567, 0.06613837262006449};
+const double DISTR[N_DISTR][2] = {{18.560714003018877, 0.0}, {19.654376985, 0.7229011129151655}, {1.5580584601152907, 0.0}, {5.302708304788567, 0.06613837262006449}};
+
+
+const double PI = 3.1415926535;
+
+// Random number generation - Gaussian distribution (Box-Muller transform)
+double stdNormal() {
+    // Standard normal distribution N(0,1)
+    return sqrt(-2*ln(1-random(1))) * cos(2*PI*random(1));
+}
+
+double Normal(double mean, double stdDev) {
+    // Gaussian distribution N(mean, stdDev^2)
+    return mean + stdDev * stdNormal();
+}
+
+// Flow functions for temperature evolution
+// Flow function mapping for temperature evolution
+// f_0: Constant temperature (no heat transfer) - Temp' = 0
+double f_0(double temp) {
+    return 0.0;
+}
+
+
+// Timed Trace Data for Validation
+const int N_E = 7;
+const int TRACE[N_E] = {0,0,0,0,0,0,0};
+const double TIMES[N_E] = {0.0,0.0,0.18333333333333332,1.9,288.79999999999995,291.2833333333333,315.29999999999995};
+const int TAU = 415;
+
+	</declaration>
+	<template>
+		<name>Program</name>
+		<declaration>clock x;
+double T = 0.0;
+int next_i = -1;
+int next_e = -1;
+
+void get_next() {
+    next_i++;
+    if(next_i &gt;= N_E) return;
+    next_e = TRACE[next_i];
+    T = TIMES[next_i];
+}
+		</declaration>
+		<location id="id0" x="200" y="0">
+			<name x="190" y="-30">working</name>
+			<label kind="invariant" x="190" y="10">x &lt;= T</label>
+		</location>
+		<location id="id1" x="0" y="0">
+			<name x="-10" y="-30">_init_</name>
+			<committed/>
+		</location>
+		<location id="id2" x="400" y="0">
+			<name x="390" y="-30">COMPLETE</name>
+		</location>
+		<init ref="id1"/>
+		<transition>
+			<source ref="id1"/>
+			<target ref="id0"/>
+			<label kind="assignment" x="50" y="0">x=0, get_next()</label>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="50">x &gt;= T &amp;&amp; next_e == 0</label>
+			<label kind="synchronisation" x="200" y="65">W_ON!</label>
+			<label kind="assignment" x="200" y="80">x=0, get_next()</label>
+			<nail x="250" y="50"/>
+			<nail x="150" y="50"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="100">x &gt;= T &amp;&amp; next_e == 1</label>
+			<label kind="synchronisation" x="200" y="115">W_OFF!</label>
+			<label kind="assignment" x="200" y="130">x=0, get_next()</label>
+			<nail x="260" y="80"/>
+			<nail x="140" y="80"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="150">x &gt;= T &amp;&amp; next_e == 2</label>
+			<label kind="synchronisation" x="200" y="165">a__0_100!</label>
+			<label kind="assignment" x="200" y="180">x=0, get_next()</label>
+			<nail x="270" y="110"/>
+			<nail x="130" y="110"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="200">x &gt;= T &amp;&amp; next_e == 3</label>
+			<label kind="synchronisation" x="200" y="215">a__100_200!</label>
+			<label kind="assignment" x="200" y="230">x=0, get_next()</label>
+			<nail x="280" y="140"/>
+			<nail x="120" y="140"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="250">x &gt;= T &amp;&amp; next_e == 4</label>
+			<label kind="synchronisation" x="200" y="265">a__200_300!</label>
+			<label kind="assignment" x="200" y="280">x=0, get_next()</label>
+			<nail x="290" y="170"/>
+			<nail x="110" y="170"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id0"/>
+			<label kind="guard" x="200" y="300">x &gt;= T &amp;&amp; next_e == 5</label>
+			<label kind="synchronisation" x="200" y="315">a__300_plus!</label>
+			<label kind="assignment" x="200" y="330">x=0, get_next()</label>
+			<nail x="300" y="200"/>
+			<nail x="100" y="200"/>
+		</transition>
+		<transition>
+			<source ref="id0"/>
+			<target ref="id2"/>
+			<label kind="guard" x="250" y="-20">next_i &gt;= N_E</label>
+		</transition>
+	</template>
+<template>
+	<name>BearingTemperature</name>
+	<declaration>// Local declarations for GR3N Bearing Temperature SHA
+clock Temp = 0.0;           // Temperature clock for continuous evolution
+double TempValue = 0.0;     // Store temperature value for constant locations
+double flowRate = 0.0;      // Flow rate for locations with temperature evolution
+int w = 0;                  // Working status (0=OFF, 1=ON)
+double assorbimento = 0.0;  // Current consumption (Amperes)
+
+// Set variables based on event and distribution
+void set_vars(int event_id, int distr_id, int flow_id) {
+    // Sample temperature from distribution
+    if(distr_id >= 0 &amp;&amp; distr_id &lt; N_DISTR) {
+        TempValue = Normal(DISTR[distr_id][0], DISTR[distr_id][1]);
+        Temp = TempValue;
+    }
+
+    // Set flow rate based on flow condition
+    if(flow_id >= 0) {
+        flowRate = flow_id;
+    }
+
+    // Update working status and assorbimento based on event
+    if(event_id == 1) {  // W_OFF
+        w = 0;
+        assorbimento = 0.0;
+    } else if(event_id == 0) {  // W_ON
+        w = 1;
+    } else if(event_id == 2) {  // a_[0,100) - implies w=1
+        w = 1;
+        assorbimento = 50.0;  // midpoint of range
+    } else if(event_id == 3) {  // a_[100,200) - implies w=1
+        w = 1;
+        assorbimento = 150.0;  // midpoint of range
+    } else if(event_id == 4) {  // a_[200,300) - implies w=1
+        w = 1;
+        assorbimento = 250.0;  // midpoint of range
+    } else if(event_id == 5) {  // a_[300,+) - implies w=1
+        w = 1;
+        assorbimento = 350.0;  // representative value
+    }
+}
+	</declaration>
+<location id="id0" x="0" y="0">
+	<name x="0" y="-20">q_0</name></location>
+<location id="id999" x="300" y="0">
+	<name x="300" y="-20">__init__</name></location>
+
+	<init ref="id999"/>
+<transition>
+	<source ref="id0"/>
+	<target ref="id0"/>
+	<label kind="synchronisation" x="0.0" y="0.0">a__0_100?</label></transition><transition>
+	<source ref="id0"/>
+	<target ref="id0"/>
+	<label kind="synchronisation" x="0.0" y="0.0">a__100_200?</label></transition><transition>
+	<source ref="id999"/>
+	<target ref="id0"/>
+	<label kind="synchronisation" x="150.0" y="0.0">W_ON?</label></transition>
+</template>
+
+<system>
+// System instantiation for GR3N validation
+p_1 = Program();
+m_1 = BearingTemperature();
+
+system p_1, m_1;
+	</system>
+	<queries>
+		<query>
+			<formula>Pr[&lt;=TAU](&lt;&gt; p_1.next_i == N_E)</formula>
+			<comment>SMC: Probability that all events are processed</comment>
+		</query>
+		<query>
+			<formula>simulate [&lt;=TAU] {m_1.Temp}</formula>
+			<comment>SMC: Simulate bearing temperature evolution</comment>
+		</query>
+	</queries>
+</nta>

@@ -15,6 +15,7 @@ LOGGER = Logger("Uppaal Results Manager")
 
 UPPAAL_OUT_PATH = config['MODEL VERIFICATION']['UPPAAL_OUT_PATH']
 SHA_NAME = sys.argv[1]
+CASE_STUDY = config['SUL CONFIGURATION']['CASE_STUDY']
 
 
 def parse_signal(input: str, label: str):
@@ -109,3 +110,52 @@ def parse_upp_results():
     signals = filter_signals(signals)
 
     return signals, energy_ci
+
+
+def parse_upp_results_GR3N():
+    """Parse UPPAAL SMC simulation results for GR3N case study (temperature data)"""
+    signals: List[List[SampledSignal]] = []
+
+    try:
+        with open(UPPAAL_OUT_PATH.format(SHA_NAME), 'r') as res_file:
+            lines = res_file.readlines()
+
+        # Find the temperature data line (format: "m_1.Temp:")
+        temp_header_idx = None
+        for i, line in enumerate(lines):
+            if 'm_1.Temp:' in line:
+                temp_header_idx = i
+                break
+
+        if temp_header_idx is None:
+            LOGGER.error("Could not find temperature data in UPPAAL output")
+            return [[]], None
+
+        # Parse simulation runs (format: "[0]: (time,temp) (time,temp) ...")
+        signals.append([])  # Only one signal type: temperature
+
+        for i in range(temp_header_idx + 1, len(lines)):
+            line = lines[i].strip()
+            if not line or not line.startswith('['):
+                break  # End of temperature data
+
+            # Extract the data part after "]: "
+            if ']: ' in line:
+                data_part = line.split(']: ')[1]
+                temp_signal = parse_signal(data_part, 'Temp')
+                signals[0].append(temp_signal)
+
+        LOGGER.info(f"Parsed {len(signals[0])} temperature simulation runs")
+
+        # Filter signals to get min, max, avg
+        if signals[0]:
+            filtered_signals = filter_signals(signals)
+            return filtered_signals, None  # No energy_ci for GR3N
+        else:
+            LOGGER.error("No temperature signals parsed")
+            return [[]], None
+
+    except Exception as e:
+        LOGGER.error(f"Error parsing GR3N results: {e}")
+        traceback.print_exc()
+        return [[]], None

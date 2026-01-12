@@ -22,11 +22,11 @@ TRACE_PATH = config['MODEL GENERATION']['TRACE_PATH']
 CASE_STUDY = config['SUL CONFIGURATION']['CASE_STUDY']
 CS_VERSION = config['SUL CONFIGURATION']['CS_VERSION']
 SAVE_PATH = config['MODEL GENERATION']['REPORT_SAVE_PATH']
-SHA_NAME = sys.argv[1].replace(CASE_STUDY + '_' + CS_VERSION, '')
-VALUES_PATH = 'resources/upp_results/histogram_values' + SHA_NAME + '.txt'
 
-#SHA_NAME = sys.argv[1]
-#VALUES_PATH = '/home/simo/Scrivania/Validation/resources/upp_results/'+ SHA_NAME + '_histogram_values' + '.txt'
+# Automatically use the model name from command line argument
+SHA_NAME = sys.argv[1]
+VALUES_PATH = f'./resources/Validation/resources/upp_results/{SHA_NAME}_histogram_values.txt'
+
 BINS = 25
 N = int(config['MODEL VERIFICATION']['N'])
 
@@ -148,5 +148,51 @@ def get_benchmark_distr():
         new_kde = KDE_Distr(kde.n, kde.factor, avg_pts, min(avg_pts), max(avg_pts), max(kde.pdf(avg_pts)))
     except np.linalg.LinAlgError:
         new_kde = KDE_Distr(len(avg_pts), 1.0, avg_pts, min(avg_pts), max(avg_pts), 1.0)
+
+    return new_kde
+
+
+def get_benchmark_distr_GR3N():
+    """Calculate benchmark distribution for GR3N (temperature) case study.
+    Uses average temperature values from all traces to create a KDE distribution.
+    """
+    path = TRACE_PATH.replace('/{}.csv', '')
+    
+    if not os.path.exists(path):
+        print(f"Warning: GR3N trace path not found: {path}")
+        # Return a dummy distribution
+        return KDE_Distr(1, 1.0, [20.0], 15.0, 25.0, 1.0)
+    
+    csv_files = os.listdir(path)
+    csv_files = [f for f in csv_files if f.endswith('.csv')]
+    
+    if len(csv_files) == 0:
+        print(f"Warning: No CSV files found in {path}")
+        return KDE_Distr(1, 1.0, [20.0], 15.0, 25.0, 1.0)
+    
+    # Parse all temperature signals (index 1 is typically temperature/thermal data)
+    temp_sigs: List[SampledSignal] = []
+    for f in csv_files:
+        try:
+            sigs = parse_data(path + '/' + f)
+            if len(sigs) > 1:  # Ensure we have temperature signal
+                temp_sigs.append(sigs[1])  # Typically Coppia (torque) or temperature
+        except Exception as e:
+            print(f"Warning: Could not parse {f}: {e}")
+            continue
+    
+    if len(temp_sigs) == 0:
+        print("Warning: No valid temperature signals found")
+        return KDE_Distr(1, 1.0, [20.0], 15.0, 25.0, 1.0)
+    
+    # Calculate average temperature for each trace
+    avg_temps = [sum([pt.value for pt in sig.points]) / len(sig.points) for sig in temp_sigs]
+    
+    try:
+        kde = gaussian_kde(avg_temps, bw_method='silverman')
+        new_kde = KDE_Distr(kde.n, kde.factor, avg_temps, min(avg_temps), max(avg_temps), max(kde.pdf(avg_temps)))
+    except (np.linalg.LinAlgError, ValueError) as e:
+        print(f"Warning: KDE failed, using simple distribution: {e}")
+        new_kde = KDE_Distr(len(avg_temps), 1.0, avg_temps, min(avg_temps), max(avg_temps), 1.0)
 
     return new_kde

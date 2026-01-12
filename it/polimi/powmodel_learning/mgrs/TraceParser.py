@@ -12,11 +12,57 @@ config.read('./resources/config/config.ini')
 config.sections()
 
 CS_VERSION = config['SUL CONFIGURATION']['CS_VERSION']
-SPEED_RANGE = int(config['ENERGY CS']['SPEED_RANGE'])
-MIN_SPEED = int(config['ENERGY CS']['MIN_SPEED'])
-MAX_SPEED = int(config['ENERGY CS']['MAX_SPEED'])
+CASE_STUDY = config['SUL CONFIGURATION']['CASE_STUDY']
 
-if CS_VERSION == 'REAL':
+# ENERGY Configuration (used when CASE_STUDY != 'GR3N')
+if CASE_STUDY != 'GR3N':
+    SPEED_RANGE = int(config['ENERGY CS']['SPEED_RANGE'])
+    MIN_SPEED = int(config['ENERGY CS']['MIN_SPEED'])
+    MAX_SPEED = int(config['ENERGY CS']['MAX_SPEED'])
+
+if CASE_STUDY == 'GR3N':
+    # GR3N Configuration
+    ASSORBIMENTO_RANGE = int(config['GR3N CS']['ASSORBIMENTO_RANGE'])
+    MIN_ASSORBIMENTO = int(config['GR3N CS']['MIN_ASSORBIMENTO'])
+    MAX_ASSORBIMENTO = int(config['GR3N CS']['MAX_ASSORBIMENTO'])
+
+    def assorbimento_model(interval: List[Timestamp], A_0):
+        return [A_0] * len(interval)
+
+    # Define flow conditions for GR3N
+    on_fc: FlowCondition = FlowCondition(0, assorbimento_model)
+
+    # Define distributions
+    off_distr = NormalDistribution(0, 0.0, 0.0)
+
+    model2distr = {0: []}
+    assorbimento_var = RealValuedVar([on_fc], [], model2distr, label='Assorbimento')
+
+    # Define events for GR3N
+    events: List[Event] = []
+    
+    # W_ON event (first event, always index 0)
+    events.append(Event('', 'W_ON', 'W_ON'))
+    
+    # Assorbimento range events
+    for i in range(MIN_ASSORBIMENTO, MAX_ASSORBIMENTO, ASSORBIMENTO_RANGE):
+        if i < MAX_ASSORBIMENTO - ASSORBIMENTO_RANGE:
+            new_guard = '{}<=A<{}'.format(i, i + ASSORBIMENTO_RANGE)
+        else:
+            new_guard = '{}<=A'.format(i)
+        events.append(Event(new_guard, 'assorbimento_{}'.format(i), 'A_{}'.format(len(events) - 1)))
+    
+    # W_OFF event (last event)
+    events.append(Event('', 'W_OFF', 'W_OFF'))
+
+    DRIVER_SIG = ['Working', 'Assorbimento']
+    DEFAULT_M = 0
+    DEFAULT_DISTR = 0
+
+    args = {'name': 'gr3n', 'driver': DRIVER_SIG, 'default_m': DEFAULT_M, 'default_d': DEFAULT_DISTR}
+    energy_cs = SystemUnderLearning([assorbimento_var], events, parse_data, label_event, get_power_param, is_chg_pt, args=args)
+
+elif CS_VERSION == 'REAL':
     def pwr_model(interval: List[Timestamp], P_0):
         interval = [ts.to_secs() for ts in interval]
         AVG_PW = 1.0
@@ -122,4 +168,9 @@ def get_timed_trace(input_file_name: str):
 
         tt_tup.append((str(diff_t), e_sym))
 
-    return tt_tup, [energy_cs.signals[-1][0], energy_cs.signals[-1][1], energy_cs.signals[-1][3]]
+    # For GR3N: return [Working, Assorbimento, Temperature, Cumulative]
+    # For ENERGY: return [w, pr, cumulative] (skips index 2)
+    if CASE_STUDY == 'GR3N':
+        return tt_tup, [energy_cs.signals[-1][0], energy_cs.signals[-1][1], energy_cs.signals[-1][2], energy_cs.signals[-1][3]]
+    else:
+        return tt_tup, [energy_cs.signals[-1][0], energy_cs.signals[-1][1], energy_cs.signals[-1][3]]

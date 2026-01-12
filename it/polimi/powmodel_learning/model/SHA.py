@@ -68,6 +68,9 @@ class Edge:
         sync_label = line.split('COLOR="#0067b0">')[1].replace('</FONT>>]\n', '')
         if CASE_STUDY == "HRI":
             sync = sync_label
+        elif CASE_STUDY == "GR3N":
+            # For GR3N, use event names directly with '?' suffix
+            sync = sync_label + '?'
         elif sync_label in ['i_0', 'l', 'u']:
             sync = sync_label + '?'
         else:

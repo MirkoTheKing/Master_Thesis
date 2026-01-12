@@ -8,7 +8,7 @@ from it.polimi.powmodel_learning.mgrs.SHA2Upp import generate_upp_model
 from it.polimi.powmodel_learning.mgrs.TraceParser import get_timed_trace
 from it.polimi.powmodel_learning.mgrs.VerMgr import run_exp
 from it.polimi.powmodel_learning.model.SHA import SHA
-from it.polimi.powmodel_learning.model.sigfeatures import SampledSignal, SignalPoint
+from it.polimi.powmodel_learning.model.sigfeatures import SampledSignal, SignalPoint, Timestamp
 from it.polimi.powmodel_learning.utils.logger import Logger
 
 LOGGER = Logger('Validation Manager')
@@ -18,6 +18,7 @@ config.sections()
 config.read('./resources/config/config.ini')
 config.sections()
 
+CASE_STUDY = config['SUL CONFIGURATION']['CASE_STUDY']
 TEST_PATH = config['MODEL GENERATION']['TRACE_PATH']
 SHA_NAME = sys.argv[1]
 RESULTS_PATH = config['MODEL VERIFICATION']['UPPAAL_OUT_PATH']
@@ -112,3 +113,115 @@ def verify_trace_compatibility(learned_sha: SHA, traces):
 def get_compatible_traces(learned_sha: SHA):
     compatible_traces = verify_trace_compatibility(learned_sha, parse_traces())
     return compatible_traces
+
+
+# GR3N-specific functions
+
+def parse_traces_GR3N():
+    """Parse GR3N traces from CSV files in folder (like ENERGY does)"""
+    folder_path = TEST_PATH.split('{')[0]
+
+    if not os.path.exists(folder_path):
+        LOGGER.error(f"GR3N trace folder not found: {folder_path}")
+        return []
+
+    csv_files = os.listdir(folder_path)
+    csv_files = [f for f in csv_files if f.endswith('.csv')]
+    csv_files.sort()
+
+    if N_DAYS is not None:
+        csv_files = csv_files[:N_DAYS]
+
+    parsed_traces = []
+    for f in csv_files:
+        trace, _ = get_timed_trace(f.replace('.csv', ''))
+        if len(trace) > 0:
+            # Ensure trace starts with W_ON (required for __init__ -> q_0 transition)
+            if trace[0][1] == 'W_OFF':
+                LOGGER.info(f"Trace {f}: Replacing first W_OFF with W_ON (required for __init__ transition)")
+                trace[0] = (trace[0][0], 'W_ON')
+            elif trace[0][1] != 'W_ON':
+                LOGGER.info(f"Trace {f}: First event is not W_ON, prepending W_ON")
+                trace.insert(0, ('0.0', 'W_ON'))
+
+            parsed_traces.append((f, f.replace('.csv', '')))
+
+    return parsed_traces
+
+
+def verify_trace_compatibility_GR3N(learned_sha: SHA, traces):
+    """Verify GR3N trace compatibility with learned SHA"""
+    compatible_traces = []
+
+    for trace in tqdm(traces):
+        tt, sigs = get_timed_trace(trace[1])
+
+        # Ensure trace starts with W_ON (required for __init__ -> q_0 transition)
+        if len(tt) > 0 and tt[0][1] == 'W_OFF':
+            LOGGER.info(f"Trace {trace[0]}: Replacing first W_OFF with W_ON")
+            tt[0] = (tt[0][0], 'W_ON')
+        elif len(tt) > 0 and tt[0][1] != 'W_ON':
+            LOGGER.info(f"Trace {trace[0]}: Prepending W_ON")
+            tt.insert(0, ('0.0', 'W_ON'))
+
+        # For GR3N, check full trace compatibility (no prefix search)
+        generate_upp_model(learned_sha, trace[1], validation=True, tt=tt)
+        run_exp(SHA_NAME)
+        generate_upp_model(learned_sha, trace[1], validation=True, tt=tt)
+
+        with open(RESULTS_PATH.format(SHA_NAME)) as res_f:
+            result = [l for l in res_f.readlines() if 'Formula is' in l][0]
+            if 'NOT' not in result:  # if trace is compatible with the SHA
+                LOGGER.info(f"Trace {trace[0]} is compatible with learned SHA")
+                # Calculate cumulative time
+                start_ts = sigs[0].points[0].timestamp.to_secs() if sigs else 0
+                cumulative_time = sum([float(tup[0]) for tup in tt])
+                compatible_traces.append((trace[0], trace[1], (tt, start_ts, cumulative_time), ([], cumulative_time)))
+            else:
+                LOGGER.warning(f"Trace {trace[0]} is NOT compatible with learned SHA")
+
+    return compatible_traces
+
+
+def get_compatible_traces_GR3N(learned_sha: SHA):
+    """Get compatible traces for GR3N case study"""
+    compatible_traces = verify_trace_compatibility_GR3N(learned_sha, parse_traces_GR3N())
+    return compatible_traces
+
+
+def get_cut_signals_GR3N(trace):
+    """Extract and cut GR3N signals (temperature/thermal data) from trace.
+    Similar to get_cut_signals but adapted for GR3N case study.
+    
+    Args:
+        trace: Tuple containing (file_name, trace_name, (tt, start_ts, cumulative_time), ...)
+    
+    Returns:
+        List of SampledSignal objects cut to the trace timeframe
+    """
+    original_sigs = get_timed_trace(trace[1])[1]
+    start_ts = trace[2][1]
+    cumulative_time = trace[2][2]
+    end_ts = start_ts + cumulative_time * 60  # Convert minutes to seconds
+
+    new_sigs = []
+    for sig in original_sigs:
+        # For GR3N, we don't need special handling for energy accumulation
+        # Just cut the signals to the timeframe
+        new_pts = [pt for pt in sig.points if start_ts <= pt.timestamp.to_secs() <= end_ts]
+        
+        if len(new_pts) > 0:
+            # Reset timestamps to start from 0
+            first_ts = new_pts[0].timestamp.to_secs()
+            new_pts_reset = [
+                SignalPoint(
+                    Timestamp(0, 0, 0, 0, int((pt.timestamp.to_secs() - first_ts) / 60), 
+                             int((pt.timestamp.to_secs() - first_ts) % 60)),
+                    pt.value
+                ) for pt in new_pts
+            ]
+            new_sigs.append(SampledSignal(new_pts_reset, sig.label))
+        else:
+            new_sigs.append(SampledSignal([], sig.label))
+    
+    return new_sigs

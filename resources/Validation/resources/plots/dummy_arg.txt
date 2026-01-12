@@ -1,0 +1,824 @@
+[main] (INFO)	Starting...
+[Dot2Uppaal] (INFO)	Starting SHA .dot file parsing...
+[Dot2Uppaal] (DEBUG)	Found 2 locations.
+[Dot2Uppaal] (DEBUG)	Found 3 edges.
+[Dot2Uppaal] (INFO)	SHA correctly generated.
+[main] (INFO)	Running GR3N validation...
+[Validation Manager] (INFO)	Trace cd1.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd10.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd11.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd12.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd13.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd14.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd15.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd16.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd17.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd2.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd3.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd4.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd5.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd6.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd7.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd8.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd9.csv: First event is not W_ON, prepending W_ON
+[Validation Manager] (INFO)	Trace cd1.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd1.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd10.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd10.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd11.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd11.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd12.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd12.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd13.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd13.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd14.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd14.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd15.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd15.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd16.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd16.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd17.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd17.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd2.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd2.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd3.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd3.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd4.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd4.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd5.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd5.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd6.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd6.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd7.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd7.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd8.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd8.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd9.csv: Prepending W_ON
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[Validation Manager] (INFO)	Trace cd9.csv is compatible with learned SHA
+[main] (INFO)	Found 17 compatible GR3N traces.
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd1...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd1...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd1
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 33.6411
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 311.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 824.4643%
+[Results Manager] (INFO)	(L*_SHA) MAE: 155.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 211.0134
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 85.6233
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 154.5197%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd10...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd10...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd10
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 453.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 1136.6622%
+[Results Manager] (INFO)	(L*_SHA) MAE: 226.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 307.2241
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 77.3514
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 111.1646%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd11...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd11...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd11
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 321.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 883.7315%
+[Results Manager] (INFO)	(L*_SHA) MAE: 160.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 214.0133
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 84.4487
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 158.8001%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd12...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd12...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd12
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.3752
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 150.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 363.3182%
+[Results Manager] (INFO)	(L*_SHA) MAE: 75.0000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 92.7832
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 90.5630
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 179.7300%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd13...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd13...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd13
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 14.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 388.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 2551.9293%
+[Results Manager] (INFO)	(L*_SHA) MAE: 14.6309
+[Results Manager] (INFO)	(L*_SHA) RMSE: 14.6309
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 78.2793
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 435.0289%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd14...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd14...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd14
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 35.3691
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 389.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 999.8288%
+[Results Manager] (INFO)	(L*_SHA) MAE: 194.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 264.9210
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 76.1591
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 115.3263%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd15...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd15...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd15
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 16.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 224.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 1246.8939%
+[Results Manager] (INFO)	(L*_SHA) MAE: 16.6309
+[Results Manager] (INFO)	(L*_SHA) RMSE: 16.6309
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 77.3285
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 364.9699%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd16...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd16...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd16
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 29.3684
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 400.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 1262.0065%
+[Results Manager] (INFO)	(L*_SHA) MAE: 200.0000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 271.3379
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 80.1191
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 172.8068%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd17...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd17...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd17
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 30.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 268.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 774.9348%
+[Results Manager] (INFO)	(L*_SHA) MAE: 134.0000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 182.3438
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 76.1831
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 148.7134%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd2...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd2...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd2
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 78.8836
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 309.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 291.7163%
+[Results Manager] (INFO)	(L*_SHA) MAE: 154.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 203.9463
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 83.6216
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 6.0062%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: True
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd3...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd3...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd3
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 20.4499
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 444.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 2071.1598%
+[Results Manager] (INFO)	(L*_SHA) MAE: 222.0000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 300.4351
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 80.7133
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 294.6881%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd4...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd4...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd4
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 47.3032
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 278.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 487.6979%
+[Results Manager] (INFO)	(L*_SHA) MAE: 139.0000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 186.0258
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 78.8365
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 66.6620%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd5...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd5...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd5
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 40.5421
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 345.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 750.9676%
+[Results Manager] (INFO)	(L*_SHA) MAE: 172.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 232.6652
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 94.6332
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 133.4196%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd6...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd6...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd6
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 16.3691
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 107.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 553.6689%
+[Results Manager] (INFO)	(L*_SHA) MAE: 16.3691
+[Results Manager] (INFO)	(L*_SHA) RMSE: 16.3691
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 85.4309
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 421.9020%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd7...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd7...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd7
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 43.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 323.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 640.3017%
+[Results Manager] (INFO)	(L*_SHA) MAE: 161.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 214.4716
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 89.2539
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 104.5660%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd8...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd8...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd8
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 20.1761
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 125.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 519.5446%
+[Results Manager] (INFO)	(L*_SHA) MAE: 62.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 77.6808
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 79.6724
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 294.8848%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Phase 1: Verifying trace compatibility for cd9...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting verification...
+[VerificationManager] (INFO)	Verification complete.
+[main] (INFO)	Phase 2: Generating full model with distributions for cd9...
+[UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
+[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
+[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
+[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
+[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
+[UppaalModelGenerator] (INFO)	Uppaal model successfully created.
+[UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
+[VerificationManager] (INFO)	Starting SMC simulation...
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[Results Manager] (INFO)	Analyzing GR3N Uppaal results...
+[Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
+[Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	-----------------------------------
+[Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd9
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 37.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 415.0000
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 1002.8174%
+[Results Manager] (INFO)	(L*_SHA) MAE: 207.5000
+[Results Manager] (INFO)	(L*_SHA) RMSE: 281.4357
+[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
+[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
+[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 82.4162
+[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 119.0122%
+[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	-----------------------------------
+[main] (INFO)	Done.

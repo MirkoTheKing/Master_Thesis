@@ -13,14 +13,151 @@ config.read('./resources/config/config.ini')
 config.sections()
 
 CS_VERSION = config['SUL CONFIGURATION']['CS_VERSION']
+CASE_STUDY = config['SUL CONFIGURATION']['CASE_STUDY']
+
 SPEED_RANGE = int(config['ENERGY CS']['SPEED_RANGE'])
 PR_RANGE = int(config['ENERGY CS']['PR_RANGE'])
 MIN_SPEED = int(config['ENERGY CS']['MIN_SPEED'])
 MAX_SPEED = int(config['ENERGY CS']['MAX_SPEED'])
 
+# GR3N Configuration
+if CASE_STUDY == 'GR3N':
+    ASSORBIMENTO_RANGE = int(config['GR3N CS']['ASSORBIMENTO_RANGE'])
+    MIN_ASSORBIMENTO = int(config['GR3N CS']['MIN_ASSORBIMENTO'])
+    MAX_ASSORBIMENTO = int(config['GR3N CS']['MAX_ASSORBIMENTO'])
+
 LOGGER = Logger('SUL DATA HANDLER')
 
-if CS_VERSION == 'REAL':
+# GR3N Case Study Implementation
+if CASE_STUDY == 'GR3N':
+    def is_chg_pt(curr, prev):
+        """Check if current state is a change point for GR3N (Working status or Assorbimento change)"""
+        # Check if Working status changed
+        if curr[0] != prev[0]:
+            return True
+        # Check if Assorbimento crossed a threshold
+        for THRESHOLD in range(MIN_ASSORBIMENTO, MAX_ASSORBIMENTO, ASSORBIMENTO_RANGE):
+            if curr[1] < THRESHOLD <= prev[1] or prev[1] < THRESHOLD <= curr[1]:
+                return True
+        return False
+
+    def label_event(events: List[Event], signals: List[SampledSignal], t: Timestamp):
+        """Label events for GR3N based on Working status and Assorbimento"""
+        working_sig = signals[0]
+        assorbimento_sig = signals[1]
+        
+        working = {pt.timestamp: (i, pt.value) for i, pt in enumerate(working_sig.points)}
+        assorbimento = {pt.timestamp: (i, pt.value) for i, pt in enumerate(assorbimento_sig.points)}
+        
+        curr_working_index, curr_working = working[t]
+        curr_assorbimento_index, curr_assorbimento = assorbimento[t]
+        
+        # Get previous values
+        if curr_working_index > 0:
+            try:
+                prev_index = [tup[0] for tup in working.values() if tup[0] < curr_working_index][-1]
+                prev_working = working_sig.points[prev_index].value
+            except IndexError:
+                prev_working = curr_working
+        else:
+            prev_working = curr_working
+            
+        if curr_assorbimento_index > 0:
+            try:
+                prev_index = [tup[0] for tup in assorbimento.values() if tup[0] < curr_assorbimento_index][-1]
+                prev_assorbimento = assorbimento_sig.points[prev_index].value
+            except IndexError:
+                prev_assorbimento = curr_assorbimento
+        else:
+            prev_assorbimento = curr_assorbimento
+        
+        identified_event = None
+        
+        # Check for Working status change (W_ON/W_OFF events)
+        if curr_working != prev_working:
+            if curr_working > 0:  # Working became TRUE
+                identified_event = events[0]  # W_ON event
+            else:  # Working became FALSE
+                identified_event = events[-1]  # W_OFF event
+        else:
+            # Check for Assorbimento threshold crossing
+            for i, THRESHOLD in enumerate(range(MIN_ASSORBIMENTO, MAX_ASSORBIMENTO, ASSORBIMENTO_RANGE)):
+                if curr_assorbimento < THRESHOLD <= prev_assorbimento or prev_assorbimento < THRESHOLD <= curr_assorbimento:
+                    # Map to appropriate Assorbimento event (between W_ON and W_OFF)
+                    identified_event = events[min(i + 1, len(events) - 2)]
+                    break
+        
+        if identified_event is None:
+            # Default to first event if nothing else matches
+            identified_event = events[0]
+            
+        return identified_event
+
+    def parse_ts(ts_str: str):
+        """Parse GR3N timestamp format: '2024-12-18 10:06:12.139329'"""
+        parts = ts_str.split()
+        date = parts[0].split('-')
+        time = parts[1].split(':')
+        seconds_parts = time[2].split('.')
+        
+        year = int(date[0])
+        month = int(date[1])
+        day = int(date[2])
+        hour = int(time[0])
+        minute = int(time[1])
+        second = int(seconds_parts[0])
+        
+        return Timestamp(year, month, day, hour, minute, second)
+
+    def parse_data(path: str):
+        """Parse GR3N CSV files with format: Time;Working;Assorbimento;TCuscinettiRiduttore"""
+        working: SampledSignal = SampledSignal([], label='Working')
+        assorbimento: SampledSignal = SampledSignal([], label='Assorbimento')
+        temperature: SampledSignal = SampledSignal([], label='Temp')
+        cumulative: SampledSignal = SampledSignal([], label='Cum')
+
+        with open(path) as csv_file:
+            reader = csv.reader(csv_file, delimiter=';')
+            cum_value = 0.0
+
+            for i, row in enumerate(reader):
+                if i == 0:  # Skip header
+                    continue
+
+                try:
+                    ts = parse_ts(row[0])
+
+                    # Parse Working status: TRUE/FALSE -> 1/0
+                    working_v = 1.0 if row[1].strip().upper() == 'TRUE' else 0.0
+                    working.points.append(SignalPoint(ts, working_v))
+
+                    # Parse Assorbimento (power absorption) - column 2
+                    assorbimento_v = float(row[2].replace(',', '.'))
+                    assorbimento.points.append(SignalPoint(ts, assorbimento_v))
+
+                    # Parse Temperature (TCuscinettiRiduttore) - column 3
+                    temp_v = float(row[3].replace(',', '.'))
+                    temperature.points.append(SignalPoint(ts, temp_v))
+
+                    # Cumulative metric (for validation)
+                    cum_value += assorbimento_v
+                    cumulative.points.append(SignalPoint(ts, cum_value))
+
+                except (IndexError, ValueError) as e:
+                    LOGGER.warning(f"Skipping malformed row {i} in {path}: {e}")
+                    continue
+
+        return [working, assorbimento, temperature, cumulative]
+
+    def get_power_param(segment: List[SignalPoint], flow: FlowCondition):
+        """Get average Assorbimento for a segment"""
+        if len(segment) == 0:
+            return 0.0
+        sum_assorbimento = sum([pt.value for pt in segment])
+        avg_assorbimento = sum_assorbimento / len(segment)
+        return avg_assorbimento
+
+elif CS_VERSION == 'REAL':
     def is_chg_pt(curr, prev):
         return abs(curr[0] - prev[0]) > SPEED_RANGE or abs(curr[1] - prev[1]) > PR_RANGE
 
