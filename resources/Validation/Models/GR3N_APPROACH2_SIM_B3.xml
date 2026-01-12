@@ -39,28 +39,18 @@ double Normal(double mean, double stdDev) {
 }
 
 // Flow functions for temperature evolution
+// Flow function mapping for temperature evolution
 // f_0: Constant temperature (no heat transfer) - Temp' = 0
 double f_0(double temp) {
     return 0.0;
 }
 
-// f_1: Linear temperature increase - Temp' = 10.0
-double f_1(double temp) {
-    return 10.0;
-}
-
-// f_2: Logarithmic temperature increase
-// Approximated with constant rate at sampled temperature
-double f_2_approx(double temp) {
-    return ln(temp + 1.0) / 20.0;
-}
-
 
 // Timed Trace Data for Validation
-const int N_E = 68;
-const int TRACE[N_E] = {0,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1};
-const double TIMES[N_E] = {0.0,9e-06,1.7e-05,1.002838,1.999921,2.999657,4.001894,5.000045,5.998853,7.00011,9.999632,11.002561,13.00013,48.998136,50.000308,56.998759,69.003063,80.00008,81.000501,85.001892,89.000655,89.999868,91.004168,92.00071,93.002242,93.002249,94.001391,94.999184,95.999028,103.997807,105.001132,112.002011,114.001544,116.000811,128.997981,156.998475,195.999885,199.997633,215.000551,249.001337,259.998729,270.002532,285.00084,296.001564,314.002132,328.999191,333.999955,337.003035,341.001898,342.001629,342.998059,343.998939,343.998948,351.997514,355.000485,355.999047,362.999979,367.999391,435.598704,455.398499,459.399913,460.400728,462.402143,472.400757,475.398818,487.401001,548.402036,548.402231};
-const int TAU = 648;
+const int N_E = 6;
+const int TRACE[N_E] = {0,3,3,1,0,1};
+const double TIMES[N_E] = {0.0,0.18333333333333332,1.9,288.79999999999995,291.2833333333333,315.29999999999995};
+const int TAU = 415;
 
 	</declaration>
 	<template>
@@ -89,12 +79,12 @@ void get_next() {
 			<name x="390" y="-30">COMPLETE</name>
 		</location>
 		<init ref="id1"/>
-		<transition id="id3">
+		<transition>
 			<source ref="id1"/>
 			<target ref="id0"/>
 			<label kind="assignment" x="50" y="0">x=0, get_next()</label>
 		</transition>
-		<transition id="id4">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id0"/>
 			<label kind="guard" x="200" y="50">x &gt;= T &amp;&amp; next_e == 0</label>
@@ -103,7 +93,7 @@ void get_next() {
 			<nail x="250" y="50"/>
 			<nail x="150" y="50"/>
 		</transition>
-		<transition id="id5">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id0"/>
 			<label kind="guard" x="200" y="100">x &gt;= T &amp;&amp; next_e == 1</label>
@@ -112,7 +102,7 @@ void get_next() {
 			<nail x="260" y="80"/>
 			<nail x="140" y="80"/>
 		</transition>
-		<transition id="id6">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id0"/>
 			<label kind="guard" x="200" y="150">x &gt;= T &amp;&amp; next_e == 2</label>
@@ -121,7 +111,7 @@ void get_next() {
 			<nail x="270" y="110"/>
 			<nail x="130" y="110"/>
 		</transition>
-		<transition id="id7">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id0"/>
 			<label kind="guard" x="200" y="200">x &gt;= T &amp;&amp; next_e == 3</label>
@@ -130,7 +120,7 @@ void get_next() {
 			<nail x="280" y="140"/>
 			<nail x="120" y="140"/>
 		</transition>
-		<transition id="id8">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id0"/>
 			<label kind="guard" x="200" y="250">x &gt;= T &amp;&amp; next_e == 4</label>
@@ -139,7 +129,7 @@ void get_next() {
 			<nail x="290" y="170"/>
 			<nail x="110" y="170"/>
 		</transition>
-		<transition id="id9">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id0"/>
 			<label kind="guard" x="200" y="300">x &gt;= T &amp;&amp; next_e == 5</label>
@@ -148,15 +138,15 @@ void get_next() {
 			<nail x="300" y="200"/>
 			<nail x="100" y="200"/>
 		</transition>
-		<transition id="id10">
+		<transition>
 			<source ref="id0"/>
 			<target ref="id2"/>
 			<label kind="guard" x="250" y="-20">next_i &gt;= N_E</label>
 		</transition>
 	</template>
-	<template>
-		<name>BearingTemperature</name>
-		<declaration>// Local declarations for GR3N Bearing Temperature SHA
+<template>
+	<name>BearingTemperature</name>
+	<declaration>// Local declarations for GR3N Bearing Temperature SHA
 clock Temp = 0.0;           // Temperature clock for continuous evolution
 double TempValue = 0.0;     // Store temperature value for constant locations
 double flowRate = 0.0;      // Flow rate for locations with temperature evolution
@@ -166,20 +156,14 @@ double assorbimento = 0.0;  // Current consumption (Amperes)
 // Set variables based on event and distribution
 void set_vars(int event_id, int distr_id, int flow_id) {
     // Sample temperature from distribution
-    if(distr_id &gt;= 0 &amp;&amp; distr_id &lt; N_DISTR) {
+    if(distr_id >= 0 &amp;&amp; distr_id &lt; N_DISTR) {
         TempValue = Normal(DISTR[distr_id][0], DISTR[distr_id][1]);
         Temp = TempValue;
     }
 
     // Set flow rate based on flow condition
-    if(flow_id == 0) {
-        flowRate = 0.0;
-    }
- else if(flow_id == 1) {
-        flowRate = 10.0;
-    }
- else if(flow_id == 2) {
-        flowRate = f_2_approx(Temp);
+    if(flow_id >= 0) {
+        flowRate = flow_id;
     }
 
     // Update working status and assorbimento based on event
@@ -203,137 +187,119 @@ void set_vars(int event_id, int distr_id, int flow_id) {
     }
 }
 	</declaration>
-		<location id="id11" x="0" y="0">
-			<name x="0" y="-20">q_4</name>
-			<label kind="invariant" x="0" y="20">Temp'==log(20.0*(t+1.0))</label>
-		</location>
-		<location id="id12" x="300" y="0">
-			<name x="300" y="-20">q_2</name>
-			<label kind="invariant" x="300" y="20">Temp'==0.0</label>
-		</location>
-		<location id="id13" x="600" y="0">
-			<name x="600" y="-20">__init__</name>
-			<label kind="invariant" x="600" y="20">Temp'==0</label>
-		</location>
-		<location id="id14" x="900" y="0">
-			<name x="900" y="-20">q_0</name>
-			<label kind="invariant" x="900" y="20">Temp'==0.0</label>
-		</location>
-		<location id="id15" x="0" y="300">
-			<name x="0" y="280">q_5</name>
-			<label kind="invariant" x="0" y="320">Temp'==0.0</label>
-		</location>
-		<location id="id16" x="300" y="300">
-			<name x="300" y="280">q_3</name>
-			<label kind="invariant" x="300" y="320">Temp'==0.0</label>
-		</location>
-		<location id="id17" x="600" y="300">
-			<name x="600" y="280">q_6</name>
-			<label kind="invariant" x="600" y="320">Temp'==0.0</label>
-		</location>
-		<location id="id18" x="900" y="300">
-			<name x="900" y="280">q_1</name>
-			<label kind="invariant" x="900" y="320">Temp'==0.0</label>
-		</location>
-		<init ref="id13"/>
-		<transition id="id19">
-			<source ref="id12"/>
-			<target ref="id12"/>
-			<label kind="synchronisation" x="240" y="-15">a__100_200?</label>
-			<label kind="assignment" x="240" y="0">set_vars(3, 0, 0)</label>
-			<nail x="270" y="-30"/>
-			<nail x="330" y="-30"/>
-		</transition>
-		<transition id="id20">
-			<source ref="id12"/>
-			<target ref="id16"/>
-			<label kind="synchronisation" x="240" y="135">W_OFF?</label>
-			<label kind="assignment" x="240" y="150">set_vars(1, 1, 0)</label>
-		</transition>
-		<transition id="id21">
-			<source ref="id11"/>
-			<target ref="id16"/>
-			<label kind="synchronisation" x="90" y="135">W_OFF?</label>
-			<label kind="assignment" x="90" y="150">set_vars(1, 1, 0)</label>
-		</transition>
-		<transition id="id22">
-			<source ref="id17"/>
-			<target ref="id16"/>
-			<label kind="synchronisation" x="390" y="285">W_OFF?</label>
-			<label kind="assignment" x="390" y="300">set_vars(1, 1, 0)</label>
-		</transition>
-		<transition id="id23">
-			<source ref="id17"/>
-			<target ref="id17"/>
-			<label kind="synchronisation" x="540" y="285">a__100_200?</label>
-			<label kind="assignment" x="540" y="300">set_vars(3, 3, 0)</label>
-			<nail x="570" y="270"/>
-			<nail x="630" y="270"/>
-		</transition>
-		<transition id="id24">
-			<source ref="id17"/>
-			<target ref="id17"/>
-			<label kind="synchronisation" x="540" y="285">a__0_100?</label>
-			<label kind="assignment" x="540" y="300">set_vars(2, 3, 0)</label>
-			<nail x="570" y="270"/>
-			<nail x="630" y="270"/>
-		</transition>
-		<transition id="id25">
-			<source ref="id13"/>
-			<target ref="id14"/>
-			<label kind="synchronisation" x="690" y="-15">W_ON?</label>
-			<label kind="assignment" x="690" y="0">set_vars(0, 0, 0)</label>
-		</transition>
-		<transition id="id26">
-			<source ref="id12"/>
-			<target ref="id11"/>
-			<label kind="synchronisation" x="90" y="-15">a__0_100?</label>
-			<label kind="assignment" x="90" y="0">set_vars(2, 2, 2)</label>
-		</transition>
-		<transition id="id27">
-			<source ref="id18"/>
-			<target ref="id12"/>
-			<label kind="synchronisation" x="540" y="135">a__100_200?</label>
-			<label kind="assignment" x="540" y="150">set_vars(3, 0, 0)</label>
-		</transition>
-		<transition id="id28">
-			<source ref="id15"/>
-			<target ref="id17"/>
-			<label kind="synchronisation" x="240" y="285">a__0_100?</label>
-			<label kind="assignment" x="240" y="300">set_vars(2, 3, 0)</label>
-		</transition>
-		<transition id="id29">
-			<source ref="id11"/>
-			<target ref="id15"/>
-			<label kind="synchronisation" x="-60" y="135">a__100_200?</label>
-			<label kind="assignment" x="-60" y="150">set_vars(3, 3, 0)</label>
-		</transition>
-		<transition id="id30">
-			<source ref="id14"/>
-			<target ref="id18"/>
-			<label kind="synchronisation" x="840" y="135">a__100_200?</label>
-			<label kind="assignment" x="840" y="150">set_vars(3, 0, 0)</label>
-		</transition>
-		<transition id="id31">
-			<source ref="id18"/>
-			<target ref="id16"/>
-			<label kind="synchronisation" x="540" y="285">W_OFF?</label>
-			<label kind="assignment" x="540" y="300">set_vars(1, 1, 0)</label>
-		</transition>
-		<transition id="id32">
-			<source ref="id14"/>
-			<target ref="id18"/>
-			<label kind="synchronisation" x="840" y="135">a__0_100?</label>
-			<label kind="assignment" x="840" y="150">set_vars(2, 0, 0)</label>
-		</transition>
-		<transition id="id33">
-			<source ref="id18"/>
-			<target ref="id12"/>
-			<label kind="synchronisation" x="540" y="135">a__0_100?</label>
-			<label kind="assignment" x="540" y="150">set_vars(2, 0, 0)</label>
-		</transition>
-	</template>
-	<system>
+<location id="sha_id2" x="0" y="0">
+	<name x="0" y="-20">q_2</name>
+	<label kind="invariant" x="0" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id999" x="300" y="0">
+	<name x="300" y="-20">__init__</name>
+	<label kind="invariant" x="300" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id1" x="600" y="0">
+	<name x="600" y="-20">q_1</name>
+	<label kind="invariant" x="600" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id3" x="900" y="0">
+	<name x="900" y="-20">q_3</name>
+	<label kind="invariant" x="900" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id0" x="0" y="300">
+	<name x="0" y="280">q_0</name>
+	<label kind="invariant" x="0" y="270">Temp'==0.0</label>
+</location>
+<location id="sha_id5" x="300" y="300">
+	<name x="300" y="280">q_5</name>
+	<label kind="invariant" x="300" y="270">Temp'==0.0</label>
+</location>
+<location id="sha_id4" x="600" y="300">
+	<name x="600" y="280">q_4</name>
+	<label kind="invariant" x="600" y="270">Temp'==log(20.0*(t+1.0))</label>
+</location>
+<location id="sha_id6" x="900" y="300">
+	<name x="900" y="280">q_6</name>
+	<label kind="invariant" x="900" y="270">Temp'==0.0</label>
+</location>
+
+	<init ref="sha_id999"/>
+<transition>
+	<source ref="sha_id0"/>
+	<target ref="sha_id1"/>
+	<label kind="synchronisation" x="300.0" y="150.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="165.0">set_vars(2, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id4"/>
+	<target ref="sha_id3"/>
+	<label kind="synchronisation" x="750.0" y="150.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="165.0">set_vars(1, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id6"/>
+	<target ref="sha_id6"/>
+	<label kind="synchronisation" x="900.0" y="300.0">a__100_200?</label>
+	<label kind="assignment" x="900.0" y="315.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id1"/>
+	<target ref="sha_id2"/>
+	<label kind="synchronisation" x="300.0" y="0.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="15.0">set_vars(2, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id2"/>
+	<target ref="sha_id3"/>
+	<label kind="synchronisation" x="450.0" y="0.0">W_OFF?</label>
+	<label kind="assignment" x="450.0" y="15.0">set_vars(1, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id1"/>
+	<target ref="sha_id3"/>
+	<label kind="synchronisation" x="750.0" y="0.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="15.0">set_vars(1, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id0"/>
+	<target ref="sha_id1"/>
+	<label kind="synchronisation" x="300.0" y="150.0">a__100_200?</label>
+	<label kind="assignment" x="300.0" y="165.0">set_vars(3, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id2"/>
+	<target ref="sha_id4"/>
+	<label kind="synchronisation" x="300.0" y="150.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="165.0">set_vars(2, 2, 2)</label>
+</transition><transition>
+	<source ref="sha_id6"/>
+	<target ref="sha_id6"/>
+	<label kind="synchronisation" x="900.0" y="300.0">a__0_100?</label>
+	<label kind="assignment" x="900.0" y="315.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id6"/>
+	<target ref="sha_id3"/>
+	<label kind="synchronisation" x="900.0" y="150.0">W_OFF?</label>
+	<label kind="assignment" x="900.0" y="165.0">set_vars(1, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id2"/>
+	<target ref="sha_id2"/>
+	<label kind="synchronisation" x="0.0" y="0.0">a__100_200?</label>
+	<label kind="assignment" x="0.0" y="15.0">set_vars(3, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id5"/>
+	<target ref="sha_id6"/>
+	<label kind="synchronisation" x="600.0" y="300.0">a__0_100?</label>
+	<label kind="assignment" x="600.0" y="315.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id1"/>
+	<target ref="sha_id2"/>
+	<label kind="synchronisation" x="300.0" y="0.0">a__100_200?</label>
+	<label kind="assignment" x="300.0" y="15.0">set_vars(3, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id4"/>
+	<target ref="sha_id5"/>
+	<label kind="synchronisation" x="450.0" y="300.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="315.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id999"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="150.0" y="150.0">W_ON?</label>
+	<label kind="assignment" x="150.0" y="165.0">set_vars(0, 0, 0)</label>
+</transition>
+</template>
+
+<system>
 // System instantiation for GR3N validation
 p_1 = Program();
 m_1 = BearingTemperature();
@@ -344,141 +310,10 @@ system p_1, m_1;
 		<query>
 			<formula>Pr[&lt;=TAU](&lt;&gt; p_1.next_i == N_E)</formula>
 			<comment>SMC: Probability that all events are processed</comment>
-			<result outcome="success" type="interval" value="≤ 0.0499441 (95% CI)" timestamp="2025-12-23 16:10:50 +0100">
-				<details>≤ 0.0499441 (95% CI)</details>
-			</result>
 		</query>
 		<query>
 			<formula>simulate [&lt;=TAU] {m_1.Temp}</formula>
 			<comment>SMC: Simulate bearing temperature evolution</comment>
-			<result outcome="success" type="quality" timestamp="2025-12-23 16:11:53 +0100">
-				<plot title="Simulations (1)" xaxis="time" yaxis="value">
-					<series title="m_1.Temp" type="l" color="0xff0000" encoding="csv">0.0,0.0
-0.999243,18.560714003018877
-5.999484000000001,18.560714003018877
-5.999484000000001,1.5580584601152907
-8.079017660967608,6.145887603188568
-10.17344567262033,10.976974977465629
-12.257013744064592,15.95290445637667
-14.340581815508854,21.071407613203213
-16.43209004911789,26.333212035340352
-18.515658120562236,31.683540103568333
-20.599226192006583,37.13055332703221
-22.688992058048647,42.6814908323368
-24.772560129492994,48.29570767570892
-26.85612820093734,53.98309732645133
-28.95031969941236,59.767691243325245
-31.03388777085671,65.58606220537396
-33.117455842301055,71.46329069950022
-35.2010239137454,77.39577993994219
-37.29509104465338,83.41063274304867
-39.37865911609773,89.44468485007103
-41.46222718754208,95.52542515093474
-43.54579525898642,101.65056199931706
-45.64266802232736,107.85753447452585
-47.72623609377171,114.06567120814631
-49.80980416521606,120.31249589115487
-51.893372236660404,126.59642180834405
-53.97694030810475,132.9159873016143
-54.99232500000138,136.00820758291894
-54.99232500000138,5.263817512581859
-816.9739600000013,5.263817512581859
-816.9739600000013,5.235219347140109
-894.9705340000013,5.235219347140109
-894.9705340000013,5.233949018807403
-973.9692900000013,5.233949018807403
-973.9692900000013,5.281408981421208
-1053.9698370000015,5.281408981421208
-1053.9698370000015,5.332108263761084
-1134.9680630000014,5.332108263761084
-1134.9680630000014,5.314331667264734
-1217.9659410000013,5.314331667264734
-1217.9659410000013,5.25058356919467
-1302.9661290000013,5.25058356919467
-1302.9661290000013,5.477061255684002
-1390.9653080000012,5.477061255684002
-1390.9653080000012,5.328246138680712
-1479.963143000001,5.328246138680712
-1479.963143000001,5.276729264200282
-1569.963425000001,5.276729264200282
-1569.963425000001,5.299741294524211
-1660.9586720000011,5.299741294524211
-1660.9586720000011,5.2916461669769435
-1753.9590730000011,5.2916461669769435
-1753.9590730000011,5.252122993345791
-1847.9600270000012,5.252122993345791
-1847.9600270000012,5.203766422337649
-1942.9608920000012,5.203766422337649
-1942.9608920000012,5.3713295182585465
-2038.961421000001,5.3713295182585465
-2038.961421000001,5.3574022602232105
-2139.959241000001,5.3574022602232105
-2139.959241000001,5.305287336516335
-2249.355267000001,5.305287336516335
-2249.355267000001,5.278983545125494
-2359.753619000001,5.278983545125494
-2359.753619000001,5.359453643788494
-2482.152226000001,5.359453643788494
-2482.152226000001,5.313460350190616
-2609.553698000001,5.313460350190616
-2609.553698000001,5.355641781463803
-2742.952467000001,5.355641781463803
-2742.952467000001,5.217587468717751
-2887.352019000001,5.217587468717751
-2887.352019000001,5.252754469856809
-3042.7502830000008,5.252754469856809
-3042.7502830000008,5.247452177757255
-3203.1507040000006,5.247452177757255
-3203.1507040000006,5.252619983295534
-3370.5504640000004,5.252619983295534
-3370.5504640000004,5.290717766675787
-3546.9455110000004,5.290717766675787
-3546.9455110000004,5.210038095790563
-3724.344187,5.210038095790563
-3724.344187,5.289950616829216
-3902.743313,5.289950616829216
-3902.743313,5.314859281761008
-4100.144978,5.314859281761008
-4100.144978,5.380277581440875
-4298.543721,5.380277581440875
-4298.543721,5.344583733981971
-4505.941916,5.344583733981971
-4505.941916,5.234160584836965
-4715.341241,5.234160584836965
-4715.341241,5.387274020143378
-4926.738838,5.387274020143378
-4926.738838,5.340407300038439
-5145.134772,5.340407300038439
-5145.134772,5.380346111577881
-5366.532691,5.380346111577881
-5366.532691,5.381289896096792
-5598.927954000001,5.381289896096792
-5598.927954000001,5.28071126145675
-5842.3249430000005,5.28071126145675
-5842.3249430000005,5.33993752995232
-6087.7222440000005,5.33993752995232
-6087.7222440000005,5.3855887173498775
-6334.121067,5.3855887173498775
-6334.121067,5.31861643996724
-6590.517322,5.31861643996724
-6590.517322,5.290123917045444
-6847.916931,5.290123917045444
-6847.916931,5.330711846700392
-7106.313661,5.330711846700392
-7106.313661,5.348090104543331
-7368.713801,5.348090104543331
-7368.713801,5.381439788524031
-7654.111284,5.381439788524031
-7654.111284,5.367318478735096
-7954.509053999999,5.367318478735096
-7954.509053999999,5.394888856722573
-8267.910467999998,5.394888856722573
-8267.910467999998,5.324109379037307
-8468.0,5.324109379037307
-					</series>
-					<comment/>
-				</plot>
-			</result>
 		</query>
 	</queries>
 </nta>

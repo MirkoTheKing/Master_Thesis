@@ -1,0 +1,12 @@
+Options for the verification:
+  Generating no trace
+  Search order is breadth first
+  Using conservative space optimisation
+  Seed is 1768212605
+  State space representation uses minimal constraint systems with future testing
+  Using HashMap + Compress integers for discrete state storage
+
+Verifying formula 1 at c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/Models/GR3N_APPROACH2_SIM_B3.q:1
+ -- Formula is satisfied.
+m_1.Temp:
+[0]: (0,0) (0,18.56071400301888) (290.8833333333333,18.56071400301888) (290.8833333333333,20.48304130631819) (415,20.48304130631819)

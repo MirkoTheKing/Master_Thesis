@@ -433,16 +433,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd1
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 33.6411
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.7167
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 41.3910%
-[Results Manager] (INFO)	(L*_SHA) MAE: 7.8129
-[Results Manager] (INFO)	(L*_SHA) RMSE: 8.0885
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 85.7442
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 154.8792%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4762
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 39.1333%
+[Results Manager] (INFO)	(L*_SHA) MAE: 7.9710
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.2233
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd10...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -485,16 +479,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd10
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.0883
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 45.1601%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.6695
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.2354
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 78.7993
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 115.1172%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.4442
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 46.9185%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.1816
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.7612
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd11...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -537,16 +525,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd11
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.7167
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 39.5765%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.4751
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.2134
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 76.1604
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 133.4000%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4762
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 37.2488%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.6332
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.2328
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd12...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -587,16 +569,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd12
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.3752
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.7167
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 39.0993%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.3785
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.7271
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 86.7797
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 168.0439%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4762
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 36.7532%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.2774
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.7156
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd13...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -639,16 +615,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd13
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 14.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.5400
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 33.5532%
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.8697
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.8070%
 [Results Manager] (INFO)	(L*_SHA) MAE: 14.6309
 [Results Manager] (INFO)	(L*_SHA) RMSE: 14.6309
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 90.9290
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 521.4881%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd14...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -691,16 +661,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd14
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 35.3691
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.5801
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 47.4681%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.8158
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.8456
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 78.9158
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 123.1205%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4892
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 42.0704%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.6065
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3878
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd15...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -743,16 +707,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd15
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 16.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.5801
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 11.7204%
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4892
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 23.2000%
 [Results Manager] (INFO)	(L*_SHA) MAE: 16.6309
 [Results Manager] (INFO)	(L*_SHA) RMSE: 16.6309
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 89.4096
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 437.6130%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd16...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -795,16 +753,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd16
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 29.3684
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.2113
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 34.5853%
-[Results Manager] (INFO)	(L*_SHA) MAE: 7.2639
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.8303
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 88.2580
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 200.5200%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.8273
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.8927%
+[Results Manager] (INFO)	(L*_SHA) MAE: 7.0079
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.7679
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd17...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -847,16 +799,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd17
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 30.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.9849
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 38.0202%
-[Results Manager] (INFO)	(L*_SHA) MAE: 9.0653
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.0812
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 81.8145
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 167.0984%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.9080
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.0066%
+[Results Manager] (INFO)	(L*_SHA) MAE: 9.2008
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.2215
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd2...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -899,16 +845,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd2
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 78.8836
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4272
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 74.1047%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.6992
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.3428
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 86.6759
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 9.8782%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: True
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.1328
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 74.4778%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.0552
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.1438
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd3...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -951,16 +891,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd3
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 20.4499
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.9212
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 12.3651%
-[Results Manager] (INFO)	(L*_SHA) MAE: 4.1746
-[Results Manager] (INFO)	(L*_SHA) RMSE: 8.0728
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 80.3235
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 292.7816%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2695
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 10.6624%
+[Results Manager] (INFO)	(L*_SHA) MAE: 4.6732
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.7994
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd4...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -1003,16 +937,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd4
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 47.3032
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.9212
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 62.1141%
-[Results Manager] (INFO)	(L*_SHA) MAE: 4.7975
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.2600
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 82.3352
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 74.0585%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2695
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 61.3780%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.7629
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.0195
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd5...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -1055,16 +983,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd5
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 40.5421
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.9212
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 55.7960%
-[Results Manager] (INFO)	(L*_SHA) MAE: 4.0475
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.1868
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 76.5243
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 88.7528%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2695
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 54.9371%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.0486
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.8942
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd6...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -1105,16 +1027,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd6
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 16.3691
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.8177
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 14.9581%
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.1667
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 23.1996%
 [Results Manager] (INFO)	(L*_SHA) MAE: 16.3691
 [Results Manager] (INFO)	(L*_SHA) RMSE: 16.3691
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 83.5242
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 410.2540%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd7...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -1157,16 +1073,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd7
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 43.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.0255
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 54.1025%
-[Results Manager] (INFO)	(L*_SHA) MAE: 1.7709
-[Results Manager] (INFO)	(L*_SHA) RMSE: 4.5561
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 90.2744
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 106.9050%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.9299
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 54.3215%
+[Results Manager] (INFO)	(L*_SHA) MAE: 1.6714
+[Results Manager] (INFO)	(L*_SHA) RMSE: 4.5256
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd8...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -1209,16 +1119,10 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd8
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 20.1761
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.0807
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 0.4728%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.4424
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.0387
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 83.2180
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 312.4581%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.8063
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 6.7893%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.1175
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.8971
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd9...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -1261,15 +1165,9 @@
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd9
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 37.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.1336
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 46.4973%
-[Results Manager] (INFO)	(L*_SHA) MAE: 4.4754
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.9184
-[Results Manager] (INFO)	(L*_SHA) IN EST. MIN/MAX: False
-[Results Manager] (INFO)	(L*_SHA) EST. CONFIDENCE INT.: N/A+-N/A
-[Results Manager] (INFO)	(L*_SHA) IN EST. CONFIDENCE INT.: False
-[Results Manager] (INFO)	(Benchmark) AVG TEMPERATURE: 86.7307
-[Results Manager] (INFO)	(Benchmark) TEMPERATURE ERROR: 130.4773%
-[Results Manager] (INFO)	(Benchmark) IN EST. MIN/MAX: False
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.9431
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 47.0035%
+[Results Manager] (INFO)	(L*_SHA) MAE: 4.6375
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.9680
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Done.

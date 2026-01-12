@@ -198,11 +198,6 @@ void set_vars(int event_id, int distr_id, int flow_id) {
 
 	<init ref="sha_id999"/>
 <transition>
-	<source ref="sha_id999"/>
-	<target ref="sha_id0"/>
-	<label kind="synchronisation" x="150.0" y="0.0">W_ON?</label>
-	<label kind="assignment" x="150.0" y="15.0">set_vars(0, 1, 0)</label>
-</transition><transition>
 	<source ref="sha_id0"/>
 	<target ref="sha_id0"/>
 	<label kind="synchronisation" x="0.0" y="0.0">a__0_100?</label>
@@ -212,6 +207,11 @@ void set_vars(int event_id, int distr_id, int flow_id) {
 	<target ref="sha_id0"/>
 	<label kind="synchronisation" x="0.0" y="0.0">a__100_200?</label>
 	<label kind="assignment" x="0.0" y="15.0">set_vars(3, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id999"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="150.0" y="0.0">W_ON?</label>
+	<label kind="assignment" x="150.0" y="15.0">set_vars(0, 1, 0)</label>
 </transition>
 </template>
 
