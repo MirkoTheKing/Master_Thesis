@@ -2,16 +2,11 @@ Options for the verification:
   Generating no trace
   Search order is breadth first
   Using conservative space optimisation
-  Seed is 1767961956
+  Seed is 1768210557
   State space representation uses minimal constraint systems with future testing
   Using HashMap + Compress integers for discrete state storage
 
 Verifying formula 1 at c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/Models/GR3NV2_SIM2.q:1
  -- Formula is satisfied.
 m_1.Temp:
-[0]: (0,0) (415,415)
-
---- STDERR ---
-c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/Models/GR3NV2_SIM2.xml:/nta/template[2]/location[5]/name:1: [warning] Non-unique id attribute value: id0.
-c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/Models/GR3NV2_SIM2.xml:/nta/template[2]/location[8]/name:1: [warning] Non-unique id attribute value: id1.
-c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/Models/GR3NV2_SIM2.xml:/nta/template[2]/location[10]/name:1: [warning] Non-unique id attribute value: id2.
+[0]: (0,0) (0,19.14673699412714) (415,19.14673699412714)

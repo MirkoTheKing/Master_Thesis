@@ -21,6 +21,7 @@ MIN_SPEED = int(config['ENERGY CS']['MIN_SPEED'])
 MAX_SPEED = int(config['ENERGY CS']['MAX_SPEED'])
 
 LOGGER = Logger('UppaalModelGenerator')
+logger = LOGGER  # Alias for convenience
 
 SHA_NAME = sys.argv[1]
 
@@ -40,6 +41,10 @@ LOCATION_TPLT = """<location id="{}" x="{}" y="{}">\n\t<name x="{}" y="{}">{}</n
 \t<label kind="invariant" x="{}" y="{}">P'==0 and E'==P</label>\n</location>\n"""
 
 LOCATION_TPLT_VAL = """<location id="{}" x="{}" y="{}">\n\t<name x="{}" y="{}">{}</name></location>\n"""
+
+# GR3N location template with flow condition invariant
+LOCATION_TPLT_GR3N = """<location id="{}" x="{}" y="{}">\n\t<name x="{}" y="{}">{}</name>
+\t<label kind="invariant" x="{}" y="{}">{}</label>\n</location>\n"""
 
 if CS_VERSION.lower() == 'real':
     QUERY_TPLT = """E[<=TAU;{}](max: m_1.E/60)\nsimulate[<=TAU; {}]{m_1.w, m_1.P, m_1.E/60}"""
@@ -75,17 +80,21 @@ def sha_to_upp_tplt(learned_sha: SHA, validation=False):
     x = X_START
     y = Y_START
     for loc in learned_sha.locations:
+        # Use sha_ prefix for location IDs to avoid collision with protocol template
+        loc_id = 'sha_id' + str(loc.id)
+        
         if validation:
-            new_loc_str = LOCATION_TPLT_VAL.format('id' + str(loc.id), x, y, x, y - 20, loc.name)
+            new_loc_str = LOCATION_TPLT_VAL.format(loc_id, x, y, x, y - 20, loc.name)
         else:
-            new_loc_str = LOCATION_TPLT.format('id' + str(loc.id), x, y, x, y - 20, loc.name, x, y - 30)
+            new_loc_str = LOCATION_TPLT.format(loc_id, x, y, x, y - 20, loc.name, x, y - 30)
 
         loc.x = x
         loc.y = y
         locations_str += new_loc_str
 
         if loc.initial:
-            learned_sha_tplt = learned_sha_tplt.replace('**INIT_ID**', 'id' + str(loc.id))
+            # Use sha_ prefix for init ref
+            learned_sha_tplt = learned_sha_tplt.replace('**INIT_ID**', loc_id)
 
         if x < X_MAX:
             x = x + X_RANGE
@@ -96,8 +105,9 @@ def sha_to_upp_tplt(learned_sha: SHA, validation=False):
 
     edges_str = ''
     for edge in learned_sha.edges:
-        start_id = 'id' + str(edge.start.id)
-        dest_id = 'id' + str(edge.dest.id)
+        # Use sha_ prefix for IDs to match location ID format
+        start_id = 'sha_id' + str(edge.start.id)
+        dest_id = 'sha_id' + str(edge.dest.id)
         x1, y1, x2, y2 = edge.start.x, edge.start.y, edge.dest.x, edge.dest.y
         mid_x = abs(x1 - x2) / 2 + min(x1, x2)
         mid_y = abs(y1 - y2) / 2 + min(y1, y2)
@@ -136,6 +146,29 @@ def sha_to_upp_tplt_GR3N(learned_sha: SHA, validation=False):
     with open(machine_path, 'r') as machine_tplt:
         lines = machine_tplt.readlines()
         learned_sha_tplt = ''.join(lines)
+    
+    # Load flow conditions from GR3N.txt for non-validation mode
+    flow_conditions = {}
+    if not validation:
+        flow_path = './resources/Validation/resources/flow_conditions/GR3N.txt'
+        try:
+            with open(flow_path, 'r') as f:
+                lines = f.readlines()
+                i = 0
+                while i < len(lines):
+                    if lines[i].strip().isdigit():
+                        flow_id = int(lines[i].strip())
+                        if i + 1 < len(lines):
+                            flow_cond = lines[i + 1].strip()
+                            flow_conditions[flow_id] = flow_cond
+                            i += 2
+                        else:
+                            i += 1
+                    else:
+                        i += 1
+            logger.info(f"Loaded {len(flow_conditions)} flow conditions: {flow_conditions}")
+        except Exception as e:
+            logger.warning(f"Could not load flow conditions from {flow_path}: {e}")
 
     locations_str = ''
     x = X_START
@@ -145,11 +178,17 @@ def sha_to_upp_tplt_GR3N(learned_sha: SHA, validation=False):
     first_loc_id = None
 
     for loc in learned_sha.locations:
+        # Use sha_ prefix for location IDs to avoid collision with protocol template
+        loc_id = 'sha_id' + str(loc.id)
+        
         if validation:
-            new_loc_str = LOCATION_TPLT_VAL.format('id' + str(loc.id), x, y, x, y - 20, loc.name)
+            new_loc_str = LOCATION_TPLT_VAL.format(loc_id, x, y, x, y - 20, loc.name)
         else:
-            # For non-validation GR3N, would need flow conditions (not implemented here)
-            new_loc_str = LOCATION_TPLT_VAL.format('id' + str(loc.id), x, y, x, y - 20, loc.name)
+            # For non-validation GR3N, add flow condition invariant
+            flow_id = loc.flow if loc.flow is not None else 0
+            flow_cond = flow_conditions.get(flow_id, "Temp'==0.0")  # Default to constant
+            new_loc_str = LOCATION_TPLT_GR3N.format(loc_id, x, y, x, y - 20, loc.name,
+                                                     x, y - 30, flow_cond)
 
         loc.x = x
         loc.y = y
@@ -168,9 +207,20 @@ def sha_to_upp_tplt_GR3N(learned_sha: SHA, validation=False):
 
     edges_str = ''
 
+    # Map event names to event IDs for set_vars() calls
+    event_to_id = {
+        'W_ON': 0,
+        'W_OFF': 1,
+        'a_[0,100)': 2,
+        'a_[100,200)': 3,
+        'a_[200,300)': 4,
+        'a_[300,+)': 5
+    }
+
     for edge in learned_sha.edges:
-        start_id = 'id' + str(edge.start.id)
-        dest_id = 'id' + str(edge.dest.id)
+        # Use sha_ prefix for IDs to match location ID format
+        start_id = 'sha_id' + str(edge.start.id)
+        dest_id = 'sha_id' + str(edge.dest.id)
         x1, y1, x2, y2 = edge.start.x, edge.start.y, edge.dest.x, edge.dest.y
         mid_x = abs(x1 - x2) / 2 + min(x1, x2)
         mid_y = abs(y1 - y2) / 2 + min(y1, y2)
@@ -187,12 +237,28 @@ def sha_to_upp_tplt_GR3N(learned_sha: SHA, validation=False):
 
         s_sync = uppaal_sync + '?'
 
-        # For validation, we only need the synchronization label (no assignments)
-        new_edge_str = EDGE_TPLT_VAL.format(start_id, dest_id, mid_x, mid_y, s_sync)
+        if validation:
+            # For validation, we only need the synchronization label (no assignments)
+            new_edge_str = EDGE_TPLT_VAL.format(start_id, dest_id, mid_x, mid_y, s_sync)
+        else:
+            # For full model, add set_vars() call with event_id, distr_id, flow_id
+            event_id = event_to_id.get(sync_name, 0)
+            distr_id = edge.dest.distr if edge.dest.distr is not None else -1
+            flow_id = edge.dest.flow if edge.dest.flow is not None else -1
+            
+            # Generate edge with assignment
+            new_edge_str = f"""<transition>
+\t<source ref="{start_id}"/>
+\t<target ref="{dest_id}"/>
+\t<label kind="synchronisation" x="{mid_x}" y="{mid_y}">{s_sync}</label>
+\t<label kind="assignment" x="{mid_x}" y="{mid_y + 15}">set_vars({event_id}, {distr_id}, {flow_id})</label>
+</transition>"""
+        
         edges_str += new_edge_str
 
     if first_loc_id is not None:
-        learned_sha_tplt = learned_sha_tplt.replace('**INIT_ID**', 'id' + str(first_loc_id))
+        # Use sha_ prefix for init ref to match location IDs
+        learned_sha_tplt = learned_sha_tplt.replace('**INIT_ID**', 'sha_id' + str(first_loc_id))
 
     learned_sha_tplt = learned_sha_tplt.replace('**TRANSITIONS**', edges_str)
 
@@ -229,12 +295,8 @@ def generate_upp_model(learned_sha: SHA, trace_day: str, validation=False, tt=No
     # For GR3N, replace machine template placeholders BEFORE inserting into NTA
     if CASE_STUDY == "GR3N":
         if validation:
-            # Replace **DISTR_ACCESS** with simple 2D array access
-            learned_sha_tplt = learned_sha_tplt.replace('TempValue = Normal(**DISTR_ACCESS**, **DISTR_ACCESS**);',
-                                                          'TempValue = Normal(DISTR[distr_id][0], DISTR[distr_id][1]);')
-
-            # Replace **FLOW_ASSIGNMENT** with empty string (no flow assignment needed for validation)
-            learned_sha_tplt = learned_sha_tplt.replace('**FLOW_ASSIGNMENT**', '// No flow assignment needed for validation')
+            # Validation template has no placeholders - it's minimal (no distributions, no flows)
+            pass
         else:
             # For full model, replace placeholders with actual distribution and flow access
             learned_sha_tplt = learned_sha_tplt.replace('TempValue = Normal(**DISTR_ACCESS**, **DISTR_ACCESS**);',
@@ -248,36 +310,9 @@ def generate_upp_model(learned_sha: SHA, trace_day: str, validation=False, tt=No
 
     # Learned Distributions Management
     if CASE_STUDY == "GR3N" and validation:
-        # For GR3N validation, we need to populate distribution data from the report
-        # Read the report to get distribution count
-        with open(REPORT_PATH.format(SHA_NAME), 'r') as report_file:
-            content = report_file.readlines()
-            start_i = content.index('--LEARNED DISTRIBUTIONS--\n')
-            end_i = content.index('--FINAL OBSERVATION TABLE--\n')
-            learned_distr_str = content[start_i:end_i]
-            learned_distr_str = [l for l in learned_distr_str if l.startswith('D_')]
-
-        # Set N_DISTR
-        n_distr = len(learned_distr_str)
-        nta_tplt = nta_tplt.replace('**N_DISTR**', str(n_distr))
-
-        # Create distribution declarations (2D array)
-        # Use dummy values for validation - we just need the structure
-        distr_2d_values = []
-        for i in range(n_distr):
-            distr_2d_values.append('{0.0, 1.0}')  # Dummy mean=0, stddev=1
-
-        distr_2d_str = 'const double DISTR[N_DISTR][2] = {{{}}};\n'.format(', '.join(distr_2d_values))
-        nta_tplt = nta_tplt.replace('**DISTR_DECL**', distr_2d_str)
-
-        # Create dummy flow functions for validation
-        flow_funcs = []
-        flow_funcs.append('// Dummy flow function for validation')
-        flow_funcs.append('double flowRate_dummy() {')
-        flow_funcs.append('    return 0.0;')
-        flow_funcs.append('}')
-        flow_func_str = '\n'.join(flow_funcs)
-        nta_tplt = nta_tplt.replace('**FLOW_FUNCTIONS**', flow_func_str)
+        # For GR3N validation, NO distributions or flows needed
+        # Validation template is minimal - just trace replay
+        pass
 
     elif CASE_STUDY == "GR3N" and not validation:
         # For GR3N full model (non-validation), populate real distributions from histogram
@@ -425,15 +460,18 @@ def generate_upp_model(learned_sha: SHA, trace_day: str, validation=False, tt=No
     # Handle trace formatting based on case study
     if CASE_STUDY == "GR3N":
         # GR3N: Map event names to integer IDs for TRACE array
+        # Events from TraceParser will be: W_ON, W_OFF, A_0, A_1, A_2, A_3
         event_map = {
             'W_ON': '0',
             'W_OFF': '1',
-            'a_[0,100)': '2',
-            'a_[100,200)': '3',
-            'a_[200,300)': '4',
-            'a_[300,+)': '5'
+            'A_0': '2',  # Corresponds to a_[0,100) - absorption 0-100A
+            'A_1': '3',  # Corresponds to a_[100,200) - absorption 100-200A  
+            'A_2': '4',  # Corresponds to a_[200,300) - absorption 200-300A
+            'A_3': '5',  # Corresponds to a_[300,+) - absorption 300+A
         }
 
+        LOGGER.info(f"Encoding GR3N trace with {len(tt)} events")
+        
         tt_str = '{'
         times_str = '{'
         cumulative_time = 0.0
@@ -444,7 +482,18 @@ def generate_upp_model(learned_sha: SHA, trace_day: str, validation=False, tt=No
             event_name = tup[1]
 
             # Map event name to integer ID
-            event_id = event_map.get(event_name, '0')
+            event_id = event_map.get(event_name, None)
+            
+            # Log first few events for debugging
+            if i < 5:
+                LOGGER.debug(f"Event {i}: time={time_delta}, name='{event_name}', id={event_id}")
+            
+            # Handle unknown events
+            if event_id is None:
+                LOGGER.error(f"UNKNOWN EVENT '{event_name}' at index {i}! Valid events: {list(event_map.keys())}")
+                LOGGER.error(f"This trace cannot be encoded. Skipping...")
+                raise ValueError(f"Unknown GR3N event: '{event_name}'")
+            
             tt_str += event_id
             # For validation: use integers (symbolic verification requirement)
             # For full model: use floats (SMC can handle doubles in guards)
@@ -459,6 +508,8 @@ def generate_upp_model(learned_sha: SHA, trace_day: str, validation=False, tt=No
 
         tt_str += '}'
         times_str += '}'
+        
+        LOGGER.info(f"Generated TRACE array: {tt_str[:100]}..." if len(tt_str) > 100 else f"Generated TRACE array: {tt_str}")
     else:
         # ENERGY: Original format
         tt_str = '{'

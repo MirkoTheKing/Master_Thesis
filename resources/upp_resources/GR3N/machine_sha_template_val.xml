@@ -1,25 +1,8 @@
 <template>
 	<name>BearingTemperature</name>
 	<declaration>// Local declarations for GR3N Bearing Temperature SHA - Validation Version
-clock Temp = 0.0;
-double TempValue = 0.0;
-double flowRate = 0.0;
-int w = 0;
-double assorbimento = 0.0;
-
-void set_vars(int event_id, int distr_id, int flow_id) {
-    if(distr_id >= 0 &amp;&amp; distr_id &lt; N_DISTR) {
-        TempValue = Normal(**DISTR_ACCESS**, **DISTR_ACCESS**);
-        Temp = TempValue;
-    }
-    **FLOW_ASSIGNMENT**
-    if(event_id == 1) {
-        w = 0;
-        assorbimento = 0.0;
-    } else if(event_id == 0) {
-        w = 1;
-    }
-}
+// MINIMAL VERSION: Only for trace compatibility checking
+// No variables needed - just checking if SHA accepts the trace (no deadlock)
 	</declaration>
 **LOCATIONS**
 	<init ref="**INIT_ID**"/>

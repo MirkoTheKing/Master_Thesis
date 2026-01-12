@@ -49,9 +49,9 @@ double f_0(double temp) {
 
 
 // Timed Trace Data for Validation
-const int N_E = 7;
-const int TRACE[N_E] = {0,0,0,0,0,0,0};
-const double TIMES[N_E] = {0.0,0.0,0.18333333333333332,1.9,288.79999999999995,291.2833333333333,315.29999999999995};
+const int N_E = 6;
+const int TRACE[N_E] = {0,3,3,1,0,1};
+const double TIMES[N_E] = {0.0,0.18333333333333332,1.9,288.79999999999995,291.2833333333333,315.29999999999995};
 const int TAU = 415;
 
 	</declaration>
@@ -189,56 +189,94 @@ void set_vars(int event_id, int distr_id, int flow_id) {
     }
 }
 	</declaration>
-<location id="id999" x="0" y="0">
-	<name x="0" y="-20">__init__</name></location>
-<location id="id6" x="300" y="0">
-	<name x="300" y="-20">q_6</name></location>
-<location id="id4" x="600" y="0">
-	<name x="600" y="-20">q_4</name></location>
-<location id="id3" x="900" y="0">
-	<name x="900" y="-20">q_3</name></location>
-<location id="id0" x="0" y="300">
-	<name x="0" y="280">q_0</name></location>
-<location id="id7" x="300" y="300">
-	<name x="300" y="280">q_7</name></location>
-<location id="id8" x="600" y="300">
-	<name x="600" y="280">q_8</name></location>
-<location id="id1" x="900" y="300">
-	<name x="900" y="280">q_1</name></location>
-<location id="id5" x="0" y="600">
-	<name x="0" y="580">q_5</name></location>
-<location id="id2" x="300" y="600">
-	<name x="300" y="580">q_2</name></location>
+<location id="sha_id4" x="0" y="0">
+	<name x="0" y="-20">q_4</name>
+	<label kind="invariant" x="0" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id2" x="300" y="0">
+	<name x="300" y="-20">q_2</name>
+	<label kind="invariant" x="300" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id5" x="600" y="0">
+	<name x="600" y="-20">q_5</name>
+	<label kind="invariant" x="600" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id999" x="900" y="0">
+	<name x="900" y="-20">__init__</name>
+	<label kind="invariant" x="900" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id0" x="0" y="300">
+	<name x="0" y="280">q_0</name>
+	<label kind="invariant" x="0" y="270">Temp'==0.0</label>
+</location>
+<location id="sha_id6" x="300" y="300">
+	<name x="300" y="280">q_6</name>
+	<label kind="invariant" x="300" y="270">Temp'==log(20.0*(t+1.0))</label>
+</location>
+<location id="sha_id8" x="600" y="300">
+	<name x="600" y="280">q_8</name>
+	<label kind="invariant" x="600" y="270">Temp'==0.0</label>
+</location>
+<location id="sha_id3" x="900" y="300">
+	<name x="900" y="280">q_3</name>
+	<label kind="invariant" x="900" y="270">Temp'==log(20.0*(t+1.0))</label>
+</location>
+<location id="sha_id7" x="0" y="600">
+	<name x="0" y="580">q_7</name>
+	<label kind="invariant" x="0" y="570">Temp'==log(20.0*(t+1.0))</label>
+</location>
+<location id="sha_id1" x="300" y="600">
+	<name x="300" y="580">q_1</name>
+	<label kind="invariant" x="300" y="570">Temp'==0.0</label>
+</location>
 
-	<init ref="id999"/>
+	<init ref="sha_id999"/>
 <transition>
-	<source ref="id8"/>
-	<target ref="id7"/>
-	<label kind="synchronisation" x="450.0" y="300.0">a__0_100?</label></transition><transition>
-	<source ref="id6"/>
-	<target ref="id7"/>
-	<label kind="synchronisation" x="300.0" y="150.0">a__0_100?</label></transition><transition>
-	<source ref="id4"/>
-	<target ref="id5"/>
-	<label kind="synchronisation" x="300.0" y="300.0">a__0_100?</label></transition><transition>
-	<source ref="id3"/>
-	<target ref="id4"/>
-	<label kind="synchronisation" x="750.0" y="0.0">a__100_200?</label></transition><transition>
-	<source ref="id1"/>
-	<target ref="id2"/>
-	<label kind="synchronisation" x="600.0" y="450.0">a__100_200?</label></transition><transition>
-	<source ref="id999"/>
-	<target ref="id0"/>
-	<label kind="synchronisation" x="0.0" y="150.0">W_ON?</label></transition><transition>
-	<source ref="id5"/>
-	<target ref="id6"/>
-	<label kind="synchronisation" x="150.0" y="300.0">a__100_200?</label></transition><transition>
-	<source ref="id0"/>
-	<target ref="id1"/>
-	<label kind="synchronisation" x="450.0" y="300.0">a__0_100?</label></transition><transition>
-	<source ref="id2"/>
-	<target ref="id3"/>
-	<label kind="synchronisation" x="600.0" y="300.0">a__0_100?</label></transition>
+	<source ref="sha_id4"/>
+	<target ref="sha_id5"/>
+	<label kind="synchronisation" x="300.0" y="0.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="15.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id5"/>
+	<target ref="sha_id6"/>
+	<label kind="synchronisation" x="450.0" y="150.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="165.0">set_vars(3, 4, 2)</label>
+</transition><transition>
+	<source ref="sha_id3"/>
+	<target ref="sha_id4"/>
+	<label kind="synchronisation" x="450.0" y="150.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="165.0">set_vars(3, 2, 0)</label>
+</transition><transition>
+	<source ref="sha_id1"/>
+	<target ref="sha_id2"/>
+	<label kind="synchronisation" x="300.0" y="300.0">a__100_200?</label>
+	<label kind="assignment" x="300.0" y="315.0">set_vars(3, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id2"/>
+	<target ref="sha_id3"/>
+	<label kind="synchronisation" x="600.0" y="150.0">a__0_100?</label>
+	<label kind="assignment" x="600.0" y="165.0">set_vars(2, 1, 2)</label>
+</transition><transition>
+	<source ref="sha_id6"/>
+	<target ref="sha_id7"/>
+	<label kind="synchronisation" x="150.0" y="450.0">a__0_100?</label>
+	<label kind="assignment" x="150.0" y="465.0">set_vars(2, 5, 2)</label>
+</transition><transition>
+	<source ref="sha_id0"/>
+	<target ref="sha_id1"/>
+	<label kind="synchronisation" x="150.0" y="450.0">a__0_100?</label>
+	<label kind="assignment" x="150.0" y="465.0">set_vars(2, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id999"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="450.0" y="150.0">W_ON?</label>
+	<label kind="assignment" x="450.0" y="165.0">set_vars(0, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id8"/>
+	<target ref="sha_id7"/>
+	<label kind="synchronisation" x="300.0" y="450.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="465.0">set_vars(2, 5, 2)</label>
+</transition>
 </template>
 
 <system>

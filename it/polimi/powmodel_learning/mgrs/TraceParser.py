@@ -153,14 +153,19 @@ def get_timed_trace(input_file_name: str):
     #    tt.e = [Event('', '', 'i_0')] + tt.e
 
     for i, event in enumerate(tt.e):
-        if event.symbol == 'i_0':
+        if CASE_STUDY == 'GR3N':
+            # For GR3N, keep the full event symbol (W_ON, W_OFF, A_0, A_1, etc.)
+            e_sym = event.symbol
+        elif event.symbol == 'i_0':
             e_sym = 'STOP'
         elif event.symbol == 'l':
             e_sym = 'LOAD'
         elif event.symbol == 'u':
             e_sym = 'UNLOAD'
         else:
+            # For ENERGY, extract the range number (e.g., 'm_5' -> '5')
             e_sym = event.symbol.split('_')[1]
+        
         if i == 0:
             diff_t = 0.0
         else:

@@ -47,9 +47,9 @@ double f_0(double temp) {
 
 
 // Timed Trace Data for Validation
-const int N_E = 7;
-const int TRACE[N_E] = {0,0,0,0,0,0,0};
-const double TIMES[N_E] = {0.0,0.0,0.18333333333333332,1.9,288.79999999999995,291.2833333333333,315.29999999999995};
+const int N_E = 6;
+const int TRACE[N_E] = {0,3,3,1,0,1};
+const double TIMES[N_E] = {0.0,0.18333333333333332,1.9,288.79999999999995,291.2833333333333,315.29999999999995};
 const int TAU = 415;
 
 	</declaration>
@@ -187,22 +187,32 @@ void set_vars(int event_id, int distr_id, int flow_id) {
     }
 }
 	</declaration>
-<location id="id0" x="0" y="0">
-	<name x="0" y="-20">q_0</name></location>
-<location id="id999" x="300" y="0">
-	<name x="300" y="-20">__init__</name></location>
+<location id="sha_id0" x="0" y="0">
+	<name x="0" y="-20">q_0</name>
+	<label kind="invariant" x="0" y="-30">Temp'==0.0</label>
+</location>
+<location id="sha_id999" x="300" y="0">
+	<name x="300" y="-20">__init__</name>
+	<label kind="invariant" x="300" y="-30">Temp'==0.0</label>
+</location>
 
-	<init ref="id999"/>
+	<init ref="sha_id999"/>
 <transition>
-	<source ref="id0"/>
-	<target ref="id0"/>
-	<label kind="synchronisation" x="0.0" y="0.0">a__0_100?</label></transition><transition>
-	<source ref="id0"/>
-	<target ref="id0"/>
-	<label kind="synchronisation" x="0.0" y="0.0">a__100_200?</label></transition><transition>
-	<source ref="id999"/>
-	<target ref="id0"/>
-	<label kind="synchronisation" x="150.0" y="0.0">W_ON?</label></transition>
+	<source ref="sha_id999"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="150.0" y="0.0">W_ON?</label>
+	<label kind="assignment" x="150.0" y="15.0">set_vars(0, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id0"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="0.0" y="0.0">a__0_100?</label>
+	<label kind="assignment" x="0.0" y="15.0">set_vars(2, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id0"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="0.0" y="0.0">a__100_200?</label>
+	<label kind="assignment" x="0.0" y="15.0">set_vars(3, 1, 0)</label>
+</transition>
 </template>
 
 <system>

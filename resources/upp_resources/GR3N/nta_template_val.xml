@@ -3,7 +3,7 @@
 <nta>
 	<declaration>
 // Global declarations for GR3N Bearing Temperature SHA - Validation Version
-// Simplified for validation queries
+// MINIMAL VERSION: Only for trace compatibility checking (no distributions, no flows)
 
 // Event channels for GR3N case study
 broadcast chan W_ON;
@@ -14,26 +14,6 @@ broadcast chan a__200_300;
 broadcast chan a__300_plus;
 
 clock t;  // Global time
-
-// Learned distribution parameters [mean, std dev]
-const int N_DISTR = **N_DISTR**;
-**DISTR_DECL**
-
-const double PI = 3.1415926535;
-
-// Random number generation - Gaussian distribution (Box-Muller transform)
-double stdNormal() {
-    // Standard normal distribution N(0,1)
-    return sqrt(-2*ln(1-random(1))) * cos(2*PI*random(1));
-}
-
-double Normal(double mean, double stdDev) {
-    // Gaussian distribution N(mean, stdDev^2)
-    return mean + stdDev * stdNormal();
-}
-
-// Flow functions for temperature evolution
-**FLOW_FUNCTIONS**
 
 // Timed Trace Data for Validation
 const int N_E = **N_EVENTS**;
