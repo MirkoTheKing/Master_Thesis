@@ -73,7 +73,7 @@ if CASE_STUDY == "GR3N":
 
         # Analyze Results using the full model
         try:
-            res.analyze_results_GR3N(sigs, benchmark_distr, plot=False, file_name=trace[1])
+            res.analyze_results_GR3N(sigs, benchmark_distr, plot=True, file_name=trace[1])
         except IndexError:
             traceback.print_exc()
             LOGGER.error("ERROR WITH TRACE {}".format(trace))

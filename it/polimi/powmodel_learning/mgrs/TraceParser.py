@@ -1,8 +1,9 @@
 import configparser
 from typing import List, Tuple
+import pandas as pd
 
 from it.polimi.powmodel_learning.model.lshafeatures import FlowCondition, NormalDistribution, RealValuedVar
-from it.polimi.powmodel_learning.model.sigfeatures import Event, Timestamp
+from it.polimi.powmodel_learning.model.sigfeatures import Event, Timestamp, SampledSignal, SignalPoint
 from it.polimi.powmodel_learning.model.sul_functions import parse_data, label_event, get_power_param, is_chg_pt
 from it.polimi.powmodel_learning.model.sulfeatures import SystemUnderLearning
 
@@ -179,3 +180,123 @@ def get_timed_trace(input_file_name: str):
         return tt_tup, [energy_cs.signals[-1][0], energy_cs.signals[-1][1], energy_cs.signals[-1][2], energy_cs.signals[-1][3]]
     else:
         return tt_tup, [energy_cs.signals[-1][0], energy_cs.signals[-1][1], energy_cs.signals[-1][3]]
+
+
+def get_full_validation_trace_GR3N(input_file_name: str):
+    """Generate full validation trace for GR3N with events at every CSV row.
+    
+    Unlike get_timed_trace() which uses is_chg_pt() filtering for learning,
+    this creates an event for every timestamp in the CSV for accurate validation.
+    
+    Returns:
+        tt_tup: List of (time_delta, event_symbol) tuples for every CSV row
+        signals: List of sampled signals [Working, Assorbimento, Temperature, Cumulative]
+    """
+    csv_path = TEST_PATH.format(input_file_name)
+    df = pd.read_csv(csv_path, sep=';', decimal=',')
+    df.columns = df.columns.str.strip()
+    
+    # Handle different time column names
+    time_col = None
+    for col in ['Time', 'time', 'Timestamp', 'timestamp', 'Unnamed: 0']:
+        if col in df.columns:
+            time_col = col
+            break
+    
+    if time_col is None:
+        raise ValueError(f"No time column found in {input_file_name}. Available columns: {df.columns.tolist()}")
+    
+    # Parse timestamps
+    df['Time'] = pd.to_datetime(df[time_col])
+    start_time = df['Time'].iloc[0]
+    df['Elapsed'] = (df['Time'] - start_time).dt.total_seconds()
+    
+    # Handle different Working column names
+    working_col = None
+    for col in ['Working', 'working', 'MarciaDecanter', 'Work']:
+        if col in df.columns:
+            working_col = col
+            break
+    
+    if working_col is None:
+        raise ValueError(f"No working column found in {input_file_name}. Available columns: {df.columns.tolist()}")
+    
+    # Convert columns to numeric
+    df['Assorbimento'] = pd.to_numeric(df['Assorbimento'], errors='coerce')
+    
+    # Handle different temperature column names
+    temp_col = None
+    for col in ['Temperature', 'TCuscinettiRiduttore', 'Temp']:
+        if col in df.columns:
+            temp_col = col
+            break
+    
+    if temp_col is None:
+        raise ValueError(f"No temperature column found in {input_file_name}. Available columns: {df.columns.tolist()}")
+    
+    df['Temperature'] = pd.to_numeric(df[temp_col], errors='coerce')
+    df['Cumulative'] = pd.to_numeric(df['Cumulative'], errors='coerce') if 'Cumulative' in df.columns else pd.Series([0] * len(df))
+    
+    # Generate timed trace for every row
+    tt_tup = []
+    prev_working = None
+    
+    for idx, row in df.iterrows():
+        elapsed_mins = row['Elapsed'] / 60.0
+        working = row[working_col]
+        assorbimento = row['Assorbimento']
+        
+        # Calculate time delta from previous event
+        if idx == 0:
+            time_delta = 0.0
+        else:
+            prev_elapsed = df.iloc[idx - 1]['Elapsed'] / 60.0
+            time_delta = elapsed_mins - prev_elapsed
+        
+        # Add W_ON/W_OFF event when Working changes
+        if working != prev_working:
+            if working == True or working == 'TRUE':
+                tt_tup.append((str(time_delta), 'W_ON'))
+                time_delta = 0.0  # Next event at same timestamp
+            elif working == False or working == 'FALSE':
+                tt_tup.append((str(time_delta), 'W_OFF'))
+                time_delta = 0.0
+            prev_working = working
+        
+        # Add Assorbimento event for every row
+        if pd.notna(assorbimento):
+            if assorbimento < 100:
+                event_sym = 'A_0'
+            elif assorbimento < 200:
+                event_sym = 'A_1'
+            elif assorbimento < 300:
+                event_sym = 'A_2'
+            else:
+                event_sym = 'A_3'
+            
+            tt_tup.append((str(time_delta), event_sym))
+    
+    # Build signal arrays
+    working_points = []
+    assorbimento_points = []
+    temperature_points = []
+    cumulative_points = []
+    
+    for idx, row in df.iterrows():
+        elapsed_secs = row['Elapsed']
+        ts = Timestamp(0, 0, 0, 0, int(elapsed_secs / 60), int(elapsed_secs % 60))
+        
+        working_val = 1.0 if (row[working_col] == True or row[working_col] == 'TRUE' or str(row[working_col]).upper() == 'TRUE') else 0.0
+        working_points.append(SignalPoint(ts, working_val))
+        assorbimento_points.append(SignalPoint(ts, row['Assorbimento']))
+        temperature_points.append(SignalPoint(ts, row['Temperature']))
+        cumulative_points.append(SignalPoint(ts, row['Cumulative']))
+    
+    signals = [
+        SampledSignal(working_points, 'Working'),
+        SampledSignal(assorbimento_points, 'Assorbimento'),
+        SampledSignal(temperature_points, 'Temperature'),
+        SampledSignal(cumulative_points, 'Cumulative')
+    ]
+    
+    return tt_tup, signals

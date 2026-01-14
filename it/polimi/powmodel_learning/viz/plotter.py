@@ -22,60 +22,40 @@ SAVE_PATH = config['RESULTS ANALYSIS']['PLOT_PATH']
 
 def double_plot(avg_sigs: List[List[SampledSignal]], f_name: str = None,
                 min_sigs: List[SampledSignal] = None, max_sigs: List[SampledSignal] = None):
-    fig, axs = plt.subplots(3, figsize=(40, 30))
+    fig, ax = plt.subplots(1, figsize=(40, 10))
 
     labels = ['real', 'learned']
 
-    powers = avg_sigs[0]
-    speeds = avg_sigs[1]
-    energies = avg_sigs[2]
+    # avg_sigs[0] = Temperature, avg_sigs[1] = Assorbimento, avg_sigs[2] = Cumulative/Working
+    temperatures = avg_sigs[0]  # [real_temp, learned_temp]
+    
     if min_sigs is not None:
-        min_power = min_sigs[0]
-        max_power = max_sigs[0]
-        min_energy = min_sigs[1]
-        max_energy = max_sigs[1]
+        min_temp = min_sigs[0]
+        max_temp = max_sigs[0]
 
-    for i, sig in enumerate(energies):
-        if i == 0:
-            axs[0].plot([pt.timestamp.to_secs() * 60 for pt in sig.points], [pt.value for pt in sig.points],
-                        label=labels[i])
-        else:
-            axs[0].plot([pt.timestamp.to_secs() for pt in sig.points], [pt.value for pt in sig.points], label=labels[i])
-
-    for i, sig in enumerate(powers):
-        if i == 0:
-            axs[1].plot([pt.timestamp.to_secs() * 60 for pt in sig.points], [pt.value for pt in sig.points],
-                        label=labels[i])
-        else:
-            axs[1].plot([pt.timestamp.to_secs() for pt in sig.points], [pt.value for pt in sig.points], label=labels[i])
-
-    for i, sig in enumerate(speeds):
-        if i == 0:
-            axs[2].plot([pt.timestamp.to_secs() * 60 for pt in sig.points], [pt.value for pt in sig.points],
-                        label=labels[i])
-        else:
-            axs[2].plot([pt.timestamp.to_secs() for pt in sig.points], [pt.value for pt in sig.points], label=labels[i])
+    # Plot Temperature (main comparison - real vs learned)
+    for i, sig in enumerate(temperatures):
+        ax.plot([pt.timestamp.to_secs() for pt in sig.points], [pt.value for pt in sig.points],
+                    label=labels[i], linewidth=2)
 
     if min_sigs is not None and False:
-        axs[0].plot([pt.timestamp.to_secs() for pt in min_energy.points],
-                    [pt.value for pt in min_energy.points], '--', label='min', color='orange')
-        axs[0].plot([pt.timestamp.to_secs() for pt in max_energy.points],
-                    [pt.value for pt in max_energy.points], '--', label='max', color='orange')
-        axs[1].plot([pt.timestamp.to_secs() for pt in min_power.points],
-                    [pt.value for pt in min_power.points], '--', label='min', color='orange')
-        axs[1].plot([pt.timestamp.to_secs() for pt in max_power.points],
-                    [pt.value for pt in max_power.points], '--', label='max', color='orange')
+        ax.plot([pt.timestamp.to_secs() for pt in min_temp.points],
+                    [pt.value for pt in min_temp.points], '--', label='min', color='orange')
+        ax.plot([pt.timestamp.to_secs() for pt in max_temp.points],
+                    [pt.value for pt in max_temp.points], '--', label='max', color='orange')
 
-    axs[0].legend(fontsize=24)
-    axs[1].legend(fontsize=24)
-    axs[2].legend(fontsize=24)
+    ax.set_title('Temperature (°C) - Real vs Learned', fontsize=28)
+    ax.set_xlabel('Time (seconds)', fontsize=24)
+    ax.set_ylabel('Temperature (°C)', fontsize=24)
+    ax.legend(fontsize=24)
+    ax.grid(True, alpha=0.3)
 
     if f_name is None:
         fig.savefig(SAVE_PATH.format(TRACE_NAME), dpi=600)
     else:
         fig.savefig(SAVE_PATH.format(f_name + '_{}'.format(random.randint(0, 1000))), dpi=600)
 
-    del fig, axs
+    plt.close(fig)
 
 
 def single_plot(timestamps1: List[Timestamp], v1: List[float],

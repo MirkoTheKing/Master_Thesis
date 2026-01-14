@@ -1,7 +1,7 @@
 [main] (INFO)	Starting...
 [Dot2Uppaal] (INFO)	Starting SHA .dot file parsing...
-[Dot2Uppaal] (DEBUG)	Found 2 locations.
-[Dot2Uppaal] (DEBUG)	Found 3 edges.
+[Dot2Uppaal] (DEBUG)	Found 10 locations.
+[Dot2Uppaal] (DEBUG)	Found 9 edges.
 [Dot2Uppaal] (INFO)	SHA correctly generated.
 [main] (INFO)	Running GR3N validation...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
@@ -27,6 +27,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd1.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd1.csv: Filtered events=8, Full validation events=408
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -50,6 +51,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd10.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd10.csv: Filtered events=9, Full validation events=513
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -73,6 +75,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd11.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd11.csv: Filtered events=6, Full validation events=247
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 4 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -94,6 +97,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd12.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd12.csv: Filtered events=4, Full validation events=299
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 15 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -117,6 +121,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd13.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd13.csv: Filtered events=15, Full validation events=598
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -140,6 +145,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd14.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd14.csv: Filtered events=9, Full validation events=585
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -163,6 +169,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd15.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd15.csv: Filtered events=9, Full validation events=262
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -186,6 +193,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd16.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd16.csv: Filtered events=6, Full validation events=325
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -209,6 +217,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd17.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd17.csv: Filtered events=6, Full validation events=290
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 16 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -232,6 +241,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd2.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd2.csv: Filtered events=16, Full validation events=1606
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 21 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -255,6 +265,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd3.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd3.csv: Filtered events=21, Full validation events=433
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 11 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -278,6 +289,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd4.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd4.csv: Filtered events=11, Full validation events=542
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -301,6 +313,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd5.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd5.csv: Filtered events=9, Full validation events=564
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 4 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -322,6 +335,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd6.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd6.csv: Filtered events=4, Full validation events=92
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 15 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -345,6 +359,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd7.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd7.csv: Filtered events=15, Full validation events=568
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 7 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -368,6 +383,7 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd8.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd8.csv: Filtered events=7, Full validation events=169
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -391,16 +407,17 @@
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd9.csv is compatible with learned SHA
+[Validation Manager] (INFO)	Trace cd9.csv: Filtered events=6, Full validation events=352
 [main] (INFO)	Found 17 compatible GR3N traces.
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd1...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 8 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 408 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.8666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=188.0, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=1.9833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=11.9166729, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.5000000175291461e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -408,45 +425,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd1...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 8 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 408 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.8666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=188.0, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=1.9833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=11.9166729, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.5000000175291461e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 401 points, time range: 0.00s to 13391.00s (223.18 min)
+[Results Manager] (INFO)	Simulated signal: 423 points, time range: 0.00s to 19380.00s (323.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 13391.00s (223.18 min)
+[Results Manager] (INFO)	Real signal after clipping: 401 points
+[Results Manager] (INFO)	Simulated signal after clipping: 6 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd1
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd1
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 33.6411
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4762
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 39.1333%
-[Results Manager] (INFO)	(L*_SHA) MAE: 7.9710
-[Results Manager] (INFO)	(L*_SHA) RMSE: 8.2233
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 125.1032
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 283.3894%
+[Results Manager] (INFO)	(L*_SHA) MAE: 36.9533
+[Results Manager] (INFO)	(L*_SHA) RMSE: 44.1742
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd10...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 513 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.26666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=0.95, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=324.2, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=6.083353416666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333281906334e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -454,45 +481,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd10...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 513 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.26666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=0.95, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=324.2, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=6.083353416666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333281906334e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 504 points, time range: 0.00s to 21583.00s (359.72 min)
+[Results Manager] (INFO)	Simulated signal: 2972 points, time range: 0.00s to 27540.00s (459.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 21583.00s (359.72 min)
+[Results Manager] (INFO)	Real signal after clipping: 504 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2070 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd10
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd10
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.4442
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 46.9185%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.1816
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.7612
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 37.3691
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 1233.1915
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 3200.0261%
+[Results Manager] (INFO)	(L*_SHA) MAE: 68.6261
+[Results Manager] (INFO)	(L*_SHA) RMSE: 84.9473
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd11...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 247 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.25, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.0, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=206.83333333333334, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.533333333333333, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=33.07673945, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.500000053056283e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -500,44 +537,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd11...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 247 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.25, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.0, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=206.83333333333334, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.533333333333333, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=33.07673945, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.500000053056283e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 240 points, time range: 0.00s to 15302.00s (255.03 min)
+[Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 21300.00s (355.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 15302.00s (255.03 min)
+[Results Manager] (INFO)	Real signal after clipping: 240 points
+[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd11
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd11
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4762
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 37.2488%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.6332
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.2328
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 31.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.4124
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 44.9514%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.0284
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.5799
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd12...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 4 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 299 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.2833333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.8833333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=49.05, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=2.106733016666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333281906334e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -545,44 +593,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd12...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 4 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 299 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.2833333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.8833333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=49.05, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=2.106733016666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333281906334e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 296 points, time range: 0.00s to 3139.00s (52.32 min)
+[Results Manager] (INFO)	Simulated signal: 3288 points, time range: 0.00s to 9120.00s (152.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 3139.00s (52.32 min)
+[Results Manager] (INFO)	Real signal after clipping: 296 points
+[Results Manager] (INFO)	Simulated signal after clipping: 125 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd12
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd12
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.3752
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4762
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 36.7532%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.2774
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.7156
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 34.3390
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 345.7754
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 906.9453%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.7062
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.1913
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd13...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 15 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 598 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.6666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=144.11666666666667, name='A_1', id=3
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,3,3,3,3,1,0,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=438.06003433333336, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333328752196394e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -590,45 +649,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd13...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 15 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 598 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.6666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=144.11666666666667, name='A_1', id=3
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,3,3,3,3,1,0,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=438.06003433333336, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333328752196394e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 589 points, time range: 0.00s to 43605.00s (726.75 min)
+[Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 49560.00s (826.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 43605.00s (726.75 min)
+[Results Manager] (INFO)	Real signal after clipping: 589 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd13
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd13
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 14.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.8697
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.8070%
-[Results Manager] (INFO)	(L*_SHA) MAE: 14.6309
-[Results Manager] (INFO)	(L*_SHA) RMSE: 14.6309
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 33.6474
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.5321
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 41.9508%
+[Results Manager] (INFO)	(L*_SHA) MAE: 8.1444
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.3471
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd14...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 585 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.21666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.5166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=256.26666666666665, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=131.86998185000002, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999997688391886e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -636,45 +705,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd14...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 585 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.21666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.5166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=256.26666666666665, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=131.86998185000002, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999997688391886e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 578 points, time range: 0.00s to 25263.00s (421.05 min)
+[Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 31260.00s (521.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 25263.00s (421.05 min)
+[Results Manager] (INFO)	Real signal after clipping: 578 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd14
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd14
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 35.3691
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4892
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 42.0704%
-[Results Manager] (INFO)	(L*_SHA) MAE: 6.6065
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3878
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 30.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.5321
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 36.2340%
+[Results Manager] (INFO)	(L*_SHA) MAE: 8.1444
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.3471
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd15...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 262 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.05, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=0.9666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=101.7, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=369.5001469, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.333333443653828e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -682,45 +761,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd15...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 262 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.05, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=0.9666666666666667, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=101.7, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=369.5001469, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.333333443653828e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 255 points, time range: 0.00s to 29648.00s (494.13 min)
+[Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 35640.00s (594.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 29648.00s (494.13 min)
+[Results Manager] (INFO)	Real signal after clipping: 255 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd15
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd15
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 16.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.4892
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 23.2000%
-[Results Manager] (INFO)	(L*_SHA) MAE: 16.6309
-[Results Manager] (INFO)	(L*_SHA) RMSE: 16.6309
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 29.6275
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.4054
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 41.2526%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.0600
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6226
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd16...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 325 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=276.35, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 2: time=2.4833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 3: time=10.316666666666666, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.5833333333333335, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=224.51340530000002, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333331594367337e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -728,45 +817,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd16...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 325 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=276.35, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 2: time=2.4833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 3: time=10.316666666666666, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.5833333333333335, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=224.51340530000002, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333331594367337e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 318 points, time range: 0.00s to 31473.00s (524.55 min)
+[Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 37440.00s (624.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 31473.00s (524.55 min)
+[Results Manager] (INFO)	Real signal after clipping: 318 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd16
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd16
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 29.3684
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.8273
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.8927%
-[Results Manager] (INFO)	(L*_SHA) MAE: 7.0079
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.7679
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 31.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.4054
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 44.9734%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.0600
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6226
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd17...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 290 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.0166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=156.15, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.4833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=12.286654050000001, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333193088492e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -774,45 +873,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd17...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 290 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.23333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.0166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=156.15, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.4833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=12.286654050000001, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333193088492e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 283 points, time range: 0.00s to 10863.00s (181.05 min)
+[Results Manager] (INFO)	Simulated signal: 7 points, time range: 0.00s to 16860.00s (281.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 10863.00s (181.05 min)
+[Results Manager] (INFO)	Real signal after clipping: 283 points
+[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd17
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd17
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 30.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.9080
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.0066%
-[Results Manager] (INFO)	(L*_SHA) MAE: 9.2008
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.2215
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 28.6469
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2956
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 36.1340%
+[Results Manager] (INFO)	(L*_SHA) MAE: 8.0954
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.1582
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd2...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 16 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 1606 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=18.85, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.08333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=4.433333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=5.9, name='A_1', id=3
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,3,3,1,0,3,3,3,3,3,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=46.8933695, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999820020093e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -820,45 +929,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd2...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 16 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 1606 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=18.85, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.08333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=4.433333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=5.9, name='A_1', id=3
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,3,3,1,0,3,3,3,3,3,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=46.8933695, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999820020093e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 1597 points, time range: 0.00s to 15363.00s (256.05 min)
+[Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 21360.00s (356.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 15363.00s (256.05 min)
+[Results Manager] (INFO)	Real signal after clipping: 1597 points
+[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd2
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd2
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 78.8836
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.1328
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 74.4778%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.0552
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.1438
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 65.1329
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.5869
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 68.3924%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.7110
+[Results Manager] (INFO)	(L*_SHA) RMSE: 10.1417
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd3...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 21 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 433 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=3.4166666666666665, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=0.016666666666666666, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1,0,3,3,3,1,0,3,3,3,3,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=111.71999355, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333015452808e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -866,45 +985,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd3...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 21 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 433 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=3.4166666666666665, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=0.016666666666666666, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1,0,3,3,3,1,0,3,3,3,3,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=111.71999355, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333015452808e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 420 points, time range: 0.00s to 27353.00s (455.88 min)
+[Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 33300.00s (555.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 27353.00s (455.88 min)
+[Results Manager] (INFO)	Real signal after clipping: 420 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd3
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd3
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 20.4499
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2695
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 10.6624%
-[Results Manager] (INFO)	(L*_SHA) MAE: 4.6732
-[Results Manager] (INFO)	(L*_SHA) RMSE: 8.7994
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 52.3358
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.0585
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 69.3165%
+[Results Manager] (INFO)	(L*_SHA) MAE: 8.8659
+[Results Manager] (INFO)	(L*_SHA) RMSE: 11.6580
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd4...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 11 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 542 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.15, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.1333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=138.16666666666666, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=10.866674216666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999997655777e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -912,45 +1041,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd4...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 11 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 542 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.15, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.1333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=138.16666666666666, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=10.866674216666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999997655777e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 535 points, time range: 0.00s to 11335.00s (188.92 min)
+[Results Manager] (INFO)	Simulated signal: 7 points, time range: 0.00s to 17280.00s (288.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 11335.00s (188.92 min)
+[Results Manager] (INFO)	Real signal after clipping: 535 points
+[Results Manager] (INFO)	Simulated signal after clipping: 6 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd4
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd4
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 47.3032
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2695
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 61.3780%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.7629
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.0195
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 51.8289
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.3132
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 66.5954%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.5110
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.2390
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd5...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 564 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.2, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.0333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=219.06666666666666, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=0.0032265666666666665, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333333340885e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -958,44 +1097,56 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd5...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 9 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 564 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.03333333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.2, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.0333333333333334, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=219.06666666666666, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=0.0032265666666666665, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333333340885e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
+[VerificationManager] (WARNING)	SMC returned non-zero exit code: 1
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 557 points, time range: 0.00s to 14749.00s (245.82 min)
+[Results Manager] (INFO)	Simulated signal: 321 points, time range: 0.00s to 2160.00s (36.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 2160.00s (36.00 min)
+[Results Manager] (INFO)	Real signal after clipping: 177 points
+[Results Manager] (INFO)	Simulated signal after clipping: 321 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd5
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd5
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 40.5421
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2695
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 54.9371%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.0486
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.8942
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 72.7971
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 79.5594%
+[Results Manager] (INFO)	(L*_SHA) MAE: 12.4234
+[Results Manager] (INFO)	(L*_SHA) RMSE: 14.0158
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd6...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 4 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 92 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.26666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.0, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=6.4, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=19.6433039, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333370724176e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -1003,44 +1154,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd6...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 4 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 92 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.26666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.0, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=6.4, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=19.6433039, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333370724176e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 89 points, time range: 0.00s to 1638.00s (27.30 min)
+[Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 7620.00s (127.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 1638.00s (27.30 min)
+[Results Manager] (INFO)	Real signal after clipping: 89 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd6
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd6
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 16.3691
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.1667
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 23.1996%
-[Results Manager] (INFO)	(L*_SHA) MAE: 16.3691
-[Results Manager] (INFO)	(L*_SHA) RMSE: 16.3691
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 26.8932
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4551
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 38.8131%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.8002
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3619
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd7...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 15 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 568 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.05, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.2, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.6833333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=13.666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,3,3,3,3,3,3,3,3,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=40.789998716666666, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999820020093e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -1048,45 +1210,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd7...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 15 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 568 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.05, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.2, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.6833333333333333, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=13.666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,3,3,3,3,3,3,3,3,3,3,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=40.789998716666666, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999820020093e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 565 points, time range: 0.00s to 15836.00s (263.93 min)
+[Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 21780.00s (363.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 15836.00s (263.93 min)
+[Results Manager] (INFO)	Real signal after clipping: 565 points
+[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd7
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd7
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 43.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.9299
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 54.3215%
-[Results Manager] (INFO)	(L*_SHA) MAE: 1.6714
-[Results Manager] (INFO)	(L*_SHA) RMSE: 4.5256
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6583
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4551
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 55.1123%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.7550
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6062
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd8...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 7 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 169 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.2, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.7166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=10.65, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=19.01995713333333, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333370724176e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -1094,45 +1266,55 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd8...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 7 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 169 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.016666666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=0.2, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=1.7166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 4: time=10.65, name='W_OFF', id=1
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=19.01995713333333, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.3333333370724176e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 164 points, time range: 0.00s to 2675.00s (44.58 min)
+[Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 8640.00s (144.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 2675.00s (44.58 min)
+[Results Manager] (INFO)	Real signal after clipping: 164 points
+[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd8
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd8
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 20.1761
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.8063
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 6.7893%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.1175
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.8971
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 25.3427
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4551
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.0699%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.8002
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3619
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Phase 1: Verifying trace compatibility for cd9...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 352 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.18333333333333332, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.7166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=286.9, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.4833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=28.893396016666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999820020093e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
@@ -1140,34 +1322,44 @@
 [main] (INFO)	Phase 2: Generating full model with distributions for cd9...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
-[UppaalModelGenerator] (INFO)	Found 4 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3']
-[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3N_SIM_histogram_values.txt
-[UppaalModelGenerator] (INFO)	Read 2146 lines from histogram file
-[UppaalModelGenerator] (INFO)	Parsed 4 distributions from histogram
-[UppaalModelGenerator] (INFO)	D_0: mean=18.560714, stddev=0.000000, n_samples=5
-[UppaalModelGenerator] (INFO)	D_1: mean=19.654377, stddev=0.722901, n_samples=532
-[UppaalModelGenerator] (INFO)	D_2: mean=1.558058, stddev=0.000000, n_samples=10
-[UppaalModelGenerator] (INFO)	D_3: mean=5.302708, stddev=0.066138, n_samples=522
-[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 6 events
+[UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
+[UppaalModelGenerator] (INFO)	Reading histogram from: ./resources/Validation/resources/upp_results/GR3NV2_SIM2_histogram_values.txt
+[UppaalModelGenerator] (INFO)	Read 622 lines from histogram file
+[UppaalModelGenerator] (INFO)	Parsed 6 distributions from histogram
+[UppaalModelGenerator] (INFO)	D_0: mean=18.284158, stddev=1.673810, n_samples=120
+[UppaalModelGenerator] (INFO)	D_1: mean=6.860798, stddev=0.297598, n_samples=132
+[UppaalModelGenerator] (INFO)	D_2: mean=34.951057, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_3: mean=38.695090, stddev=0.000000, n_samples=66
+[UppaalModelGenerator] (INFO)	D_4: mean=0.957540, stddev=0.000000, n_samples=16
+[UppaalModelGenerator] (INFO)	D_5: mean=1.535681, stddev=0.039028, n_samples=266
+[UppaalModelGenerator] (INFO)	Encoding GR3N trace with 352 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
-[UppaalModelGenerator] (DEBUG)	Event 1: time=0.18333333333333332, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 2: time=1.7166666666666666, name='A_1', id=3
-[UppaalModelGenerator] (DEBUG)	Event 3: time=286.9, name='W_OFF', id=1
-[UppaalModelGenerator] (DEBUG)	Event 4: time=2.4833333333333334, name='W_ON', id=0
-[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,3,3,1,0,1}
+[UppaalModelGenerator] (DEBUG)	Event 1: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 2: time=28.893396016666667, name='W_ON', id=0
+[UppaalModelGenerator] (DEBUG)	Event 3: time=0.0, name='A_2', id=4
+[UppaalModelGenerator] (DEBUG)	Event 4: time=1.4999999820020093e-07, name='A_2', id=4
+[UppaalModelGenerator] (INFO)	Generated TRACE array: {0,4,0,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2...
 [UppaalModelGenerator] (INFO)	Uppaal model successfully created.
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
-[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3N_SIM_out.txt
+[VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
+[Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
+[Results Manager] (INFO)	Real signal: 345 points, time range: 0.00s to 20652.00s (344.20 min)
+[Results Manager] (INFO)	Simulated signal: 7 points, time range: 0.00s to 26640.00s (444.00 min)
+[Results Manager] (INFO)	Clipped to minimum time range: 20652.00s (344.20 min)
+[Results Manager] (INFO)	Real signal after clipping: 345 points
+[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
+[Results Manager] (INFO)	Plot generated successfully for cd9
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd9
-[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 37.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.9431
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 47.0035%
-[Results Manager] (INFO)	(L*_SHA) MAE: 4.6375
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.9680
+[Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6309
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.4706
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 49.5763%
+[Results Manager] (INFO)	(L*_SHA) MAE: 2.8828
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.5923
 [Results Manager] (INFO)	-----------------------------------
 [main] (INFO)	Done.

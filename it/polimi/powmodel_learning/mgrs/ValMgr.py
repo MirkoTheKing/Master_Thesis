@@ -5,7 +5,7 @@ import sys
 from tqdm import tqdm
 
 from it.polimi.powmodel_learning.mgrs.SHA2Upp import generate_upp_model
-from it.polimi.powmodel_learning.mgrs.TraceParser import get_timed_trace
+from it.polimi.powmodel_learning.mgrs.TraceParser import get_timed_trace, get_full_validation_trace_GR3N
 from it.polimi.powmodel_learning.mgrs.VerMgr import run_exp
 from it.polimi.powmodel_learning.model.SHA import SHA
 from it.polimi.powmodel_learning.model.sigfeatures import SampledSignal, SignalPoint, Timestamp
@@ -150,33 +150,52 @@ def parse_traces_GR3N():
 
 
 def verify_trace_compatibility_GR3N(learned_sha: SHA, traces):
-    """Verify GR3N trace compatibility with learned SHA"""
+    """Verify GR3N trace compatibility with learned SHA.
+    
+    Uses filtered traces (is_chg_pt) to check compatibility with the learned SHA,
+    but returns full validation traces (all CSV rows) for accurate validation plotting.
+    """
     compatible_traces = []
 
     for trace in tqdm(traces):
-        tt, sigs = get_timed_trace(trace[1])
+        # Step 1: Use filtered trace for compatibility check
+        tt_filtered, sigs_filtered = get_timed_trace(trace[1])
 
         # Ensure trace starts with W_ON (required for __init__ -> q_0 transition)
-        if len(tt) > 0 and tt[0][1] == 'W_OFF':
+        if len(tt_filtered) > 0 and tt_filtered[0][1] == 'W_OFF':
             LOGGER.info(f"Trace {trace[0]}: Replacing first W_OFF with W_ON")
-            tt[0] = (tt[0][0], 'W_ON')
-        elif len(tt) > 0 and tt[0][1] != 'W_ON':
+            tt_filtered[0] = (tt_filtered[0][0], 'W_ON')
+        elif len(tt_filtered) > 0 and tt_filtered[0][1] != 'W_ON':
             LOGGER.info(f"Trace {trace[0]}: Prepending W_ON")
-            tt.insert(0, ('0.0', 'W_ON'))
+            tt_filtered.insert(0, ('0.0', 'W_ON'))
 
-        # For GR3N, check full trace compatibility (no prefix search)
-        generate_upp_model(learned_sha, trace[1], validation=True, tt=tt)
+        # Check compatibility using filtered trace
+        generate_upp_model(learned_sha, trace[1], validation=True, tt=tt_filtered)
         run_exp(SHA_NAME)
-        generate_upp_model(learned_sha, trace[1], validation=True, tt=tt)
+        generate_upp_model(learned_sha, trace[1], validation=True, tt=tt_filtered)
 
         with open(RESULTS_PATH.format(SHA_NAME)) as res_f:
             result = [l for l in res_f.readlines() if 'Formula is' in l][0]
             if 'NOT' not in result:  # if trace is compatible with the SHA
                 LOGGER.info(f"Trace {trace[0]} is compatible with learned SHA")
-                # Calculate cumulative time
-                start_ts = sigs[0].points[0].timestamp.to_secs() if sigs else 0
-                cumulative_time = sum([float(tup[0]) for tup in tt])
-                compatible_traces.append((trace[0], trace[1], (tt, start_ts, cumulative_time), ([], cumulative_time)))
+                
+                # Step 2: Generate full validation trace (all CSV rows) for accurate comparison
+                tt_full, sigs_full = get_full_validation_trace_GR3N(trace[1])
+                
+                # Ensure full trace also starts with W_ON
+                if len(tt_full) > 0 and tt_full[0][1] == 'W_OFF':
+                    tt_full[0] = (tt_full[0][0], 'W_ON')
+                elif len(tt_full) > 0 and tt_full[0][1] != 'W_ON':
+                    tt_full.insert(0, ('0.0', 'W_ON'))
+                
+                # Calculate cumulative time from full trace
+                start_ts = sigs_full[0].points[0].timestamp.to_secs() if sigs_full else 0
+                cumulative_time = sum([float(tup[0]) for tup in tt_full])
+                
+                LOGGER.info(f"Trace {trace[0]}: Filtered events={len(tt_filtered)}, Full validation events={len(tt_full)}")
+                
+                # Return full trace for validation
+                compatible_traces.append((trace[0], trace[1], (tt_full, start_ts, cumulative_time), ([], cumulative_time)))
             else:
                 LOGGER.warning(f"Trace {trace[0]} is NOT compatible with learned SHA")
 
@@ -191,37 +210,17 @@ def get_compatible_traces_GR3N(learned_sha: SHA):
 
 def get_cut_signals_GR3N(trace):
     """Extract and cut GR3N signals (temperature/thermal data) from trace.
-    Similar to get_cut_signals but adapted for GR3N case study.
+    Uses full validation trace with all CSV rows for accurate comparison.
     
     Args:
         trace: Tuple containing (file_name, trace_name, (tt, start_ts, cumulative_time), ...)
     
     Returns:
-        List of SampledSignal objects cut to the trace timeframe
+        List of SampledSignal objects: [Working, Assorbimento, Temperature, Cumulative]
     """
-    original_sigs = get_timed_trace(trace[1])[1]
-    start_ts = trace[2][1]
-    cumulative_time = trace[2][2]
-    end_ts = start_ts + cumulative_time * 60  # Convert minutes to seconds
-
-    new_sigs = []
-    for sig in original_sigs:
-        # For GR3N, we don't need special handling for energy accumulation
-        # Just cut the signals to the timeframe
-        new_pts = [pt for pt in sig.points if start_ts <= pt.timestamp.to_secs() <= end_ts]
-        
-        if len(new_pts) > 0:
-            # Reset timestamps to start from 0
-            first_ts = new_pts[0].timestamp.to_secs()
-            new_pts_reset = [
-                SignalPoint(
-                    Timestamp(0, 0, 0, 0, int((pt.timestamp.to_secs() - first_ts) / 60), 
-                             int((pt.timestamp.to_secs() - first_ts) % 60)),
-                    pt.value
-                ) for pt in new_pts
-            ]
-            new_sigs.append(SampledSignal(new_pts_reset, sig.label))
-        else:
-            new_sigs.append(SampledSignal([], sig.label))
+    # Use full validation trace instead of filtered trace
+    _, original_sigs = get_full_validation_trace_GR3N(trace[1])
     
-    return new_sigs
+    # The signals from get_full_validation_trace_GR3N are already properly timestamped
+    # No need to cut - they're already aligned with the full CSV data
+    return original_sigs
