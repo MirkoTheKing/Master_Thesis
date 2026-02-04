@@ -1,6 +1,7 @@
 import configparser
 import random
 import sys
+import os
 from typing import List
 
 from matplotlib import pyplot as plt
@@ -18,6 +19,10 @@ config.read('./resources/config/config.ini')
 config.sections()
 
 SAVE_PATH = config['RESULTS ANALYSIS']['PLOT_PATH']
+
+# Create model-specific output directory for plots
+model_output_dir = os.path.join(os.path.dirname(SAVE_PATH.format('')), SHA_NAME)
+os.makedirs(model_output_dir, exist_ok=True)
 
 
 def double_plot(avg_sigs: List[List[SampledSignal]], f_name: str = None,
@@ -51,10 +56,11 @@ def double_plot(avg_sigs: List[List[SampledSignal]], f_name: str = None,
     ax.grid(True, alpha=0.3)
 
     if f_name is None:
-        fig.savefig(SAVE_PATH.format(TRACE_NAME), dpi=600)
+        plot_path = os.path.join(model_output_dir, f"{TRACE_NAME}.pdf")
     else:
-        fig.savefig(SAVE_PATH.format(f_name + '_{}'.format(random.randint(0, 1000))), dpi=600)
-
+        plot_path = os.path.join(model_output_dir, f"{f_name}_{random.randint(0, 1000)}.pdf")
+    
+    fig.savefig(plot_path, dpi=600)
     plt.close(fig)
 
 

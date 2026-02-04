@@ -1,6 +1,7 @@
 import configparser
 import sys
 import traceback
+import os
 from typing import List
 
 import it.polimi.powmodel_learning.mgrs.Dot2SHA as dot2upp
@@ -11,10 +12,6 @@ from it.polimi.powmodel_learning.mgrs.DistrMgr import get_benchmark_distr, get_b
 from it.polimi.powmodel_learning.mgrs.ValMgr import get_compatible_traces, get_cut_signals, get_compatible_traces_GR3N, get_cut_signals_GR3N
 from it.polimi.powmodel_learning.utils.logger import Logger
 
-LOGGER = Logger('main')
-
-LOGGER.info("Starting...")
-
 config = configparser.ConfigParser()
 config.sections()
 config.read('./resources/config/config.ini')
@@ -23,6 +20,16 @@ config.sections()
 CASE_STUDY = config['SUL CONFIGURATION']['CASE_STUDY']
 SHA_PATH = config['MODEL GENERATION']['SHA_SAVE_PATH']
 SHA_NAME = sys.argv[1]
+
+# Create model-specific output directory
+PLOT_BASE_PATH = config['RESULTS ANALYSIS']['PLOT_PATH']
+model_output_dir = os.path.join(os.path.dirname(PLOT_BASE_PATH.format('')), SHA_NAME)
+os.makedirs(model_output_dir, exist_ok=True)
+
+# Initialize logger with model-specific output directory
+LOGGER = Logger('main', SHA_NAME, model_output_dir)
+
+LOGGER.info("Starting...")
 
 # Script to VALIDATE a learned SHA:
 # 1. L*_SHA output is converted into an Uppaal model

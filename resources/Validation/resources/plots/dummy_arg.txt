@@ -1,9 +1,7 @@
-[main] (INFO)	Starting...
 [Dot2Uppaal] (INFO)	Starting SHA .dot file parsing...
 [Dot2Uppaal] (DEBUG)	Found 10 locations.
 [Dot2Uppaal] (DEBUG)	Found 9 edges.
 [Dot2Uppaal] (INFO)	SHA correctly generated.
-[main] (INFO)	Running GR3N validation...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 8 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -408,8 +406,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [Validation Manager] (INFO)	Trace cd9.csv is compatible with learned SHA
 [Validation Manager] (INFO)	Trace cd9.csv: Filtered events=6, Full validation events=352
-[main] (INFO)	Found 17 compatible GR3N traces.
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd1...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 408 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -422,7 +418,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd1...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -452,20 +447,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 401 points, time range: 0.00s to 13391.00s (223.18 min)
 [Results Manager] (INFO)	Simulated signal: 423 points, time range: 0.00s to 19380.00s (323.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 13391.00s (223.18 min)
-[Results Manager] (INFO)	Real signal after clipping: 401 points
-[Results Manager] (INFO)	Simulated signal after clipping: 6 points
+[Results Manager] (INFO)	Using raw simulated signals: 423 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd1
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd1
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 32.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 125.1032
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 283.3894%
-[Results Manager] (INFO)	(L*_SHA) MAE: 36.9533
-[Results Manager] (INFO)	(L*_SHA) RMSE: 44.1742
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 124.7780
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 282.3926%
+[Results Manager] (INFO)	(L*_SHA) MAE: 36.6739
+[Results Manager] (INFO)	(L*_SHA) RMSE: 43.9059
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd10...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 513 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -478,7 +470,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd10...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -508,20 +499,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 504 points, time range: 0.00s to 21583.00s (359.72 min)
 [Results Manager] (INFO)	Simulated signal: 2972 points, time range: 0.00s to 27540.00s (459.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 21583.00s (359.72 min)
-[Results Manager] (INFO)	Real signal after clipping: 504 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2070 points
+[Results Manager] (INFO)	Using raw simulated signals: 2972 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd10
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd10
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 37.3691
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 1233.1915
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 3200.0261%
-[Results Manager] (INFO)	(L*_SHA) MAE: 68.6261
-[Results Manager] (INFO)	(L*_SHA) RMSE: 84.9473
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 1233.5590
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 3201.0096%
+[Results Manager] (INFO)	(L*_SHA) MAE: 68.9365
+[Results Manager] (INFO)	(L*_SHA) RMSE: 85.2407
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd11...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 247 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -534,7 +522,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd11...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -564,20 +551,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 240 points, time range: 0.00s to 15302.00s (255.03 min)
 [Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 21300.00s (355.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 15302.00s (255.03 min)
-[Results Manager] (INFO)	Real signal after clipping: 240 points
-[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	Using raw simulated signals: 5 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd11
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd11
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 31.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.4124
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 44.9514%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.0284
-[Results Manager] (INFO)	(L*_SHA) RMSE: 8.5799
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 15.3407
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 51.5009%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.8636
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.8244
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd12...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 299 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -590,7 +574,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd12...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -620,20 +603,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 296 points, time range: 0.00s to 3139.00s (52.32 min)
 [Results Manager] (INFO)	Simulated signal: 3288 points, time range: 0.00s to 9120.00s (152.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 3139.00s (52.32 min)
-[Results Manager] (INFO)	Real signal after clipping: 296 points
-[Results Manager] (INFO)	Simulated signal after clipping: 125 points
+[Results Manager] (INFO)	Using raw simulated signals: 3288 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd12
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd12
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 34.3390
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 345.7754
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 906.9453%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.7062
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.1913
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 345.5305
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 906.2321%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.7875
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3350
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd13...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 598 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -646,7 +626,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd13...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -676,20 +655,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 589 points, time range: 0.00s to 43605.00s (726.75 min)
 [Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 49560.00s (826.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 43605.00s (726.75 min)
-[Results Manager] (INFO)	Real signal after clipping: 589 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 3 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd13
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd13
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 33.6474
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.5321
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 41.9508%
-[Results Manager] (INFO)	(L*_SHA) MAE: 8.1444
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.3471
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.6197
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 47.6344%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.8695
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.7926
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd14...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 585 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -702,7 +678,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd14...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -732,20 +707,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 578 points, time range: 0.00s to 25263.00s (421.05 min)
 [Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 31260.00s (521.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 25263.00s (421.05 min)
-[Results Manager] (INFO)	Real signal after clipping: 578 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 3 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd14
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd14
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 30.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.5321
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 36.2340%
-[Results Manager] (INFO)	(L*_SHA) MAE: 8.1444
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.3471
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.7630
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 42.0096%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.9650
+[Results Manager] (INFO)	(L*_SHA) RMSE: 8.8258
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd15...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 262 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -758,7 +730,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd15...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -788,20 +759,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 255 points, time range: 0.00s to 29648.00s (494.13 min)
 [Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 35640.00s (594.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 29648.00s (494.13 min)
-[Results Manager] (INFO)	Real signal after clipping: 255 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 3 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd15
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd15
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 29.6275
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.4054
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 41.2526%
-[Results Manager] (INFO)	(L*_SHA) MAE: 6.0600
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6226
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.7630
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 40.0457%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.2984
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6462
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd16...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 325 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -814,7 +782,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd16...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -844,20 +811,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 318 points, time range: 0.00s to 31473.00s (524.55 min)
 [Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 37440.00s (624.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 31473.00s (524.55 min)
-[Results Manager] (INFO)	Real signal after clipping: 318 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 3 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd16
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd16
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 31.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.4054
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 44.9734%
-[Results Manager] (INFO)	(L*_SHA) MAE: 6.0600
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6226
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4070
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 48.1299%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.6929
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6036
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd17...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 290 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -870,7 +834,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd17...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -900,20 +863,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 283 points, time range: 0.00s to 10863.00s (181.05 min)
 [Results Manager] (INFO)	Simulated signal: 7 points, time range: 0.00s to 16860.00s (281.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 10863.00s (181.05 min)
-[Results Manager] (INFO)	Real signal after clipping: 283 points
-[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	Using raw simulated signals: 7 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd17
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd17
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 28.6469
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.2956
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 36.1340%
-[Results Manager] (INFO)	(L*_SHA) MAE: 8.0954
-[Results Manager] (INFO)	(L*_SHA) RMSE: 8.1582
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.6156
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.0169%
+[Results Manager] (INFO)	(L*_SHA) MAE: 7.3689
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.5246
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd2...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 1606 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -926,7 +886,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd2...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -956,20 +915,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 1597 points, time range: 0.00s to 15363.00s (256.05 min)
 [Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 21360.00s (356.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 15363.00s (256.05 min)
-[Results Manager] (INFO)	Real signal after clipping: 1597 points
-[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	Using raw simulated signals: 5 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd2
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd2
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 65.1329
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.5869
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 68.3924%
-[Results Manager] (INFO)	(L*_SHA) MAE: 6.7110
-[Results Manager] (INFO)	(L*_SHA) RMSE: 10.1417
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.2842
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 70.3926%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.6562
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.9529
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd3...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 433 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -982,7 +938,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd3...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1012,20 +967,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 420 points, time range: 0.00s to 27353.00s (455.88 min)
 [Results Manager] (INFO)	Simulated signal: 3 points, time range: 0.00s to 33300.00s (555.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 27353.00s (455.88 min)
-[Results Manager] (INFO)	Real signal after clipping: 420 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 3 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd3
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd3
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 52.3358
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.0585
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 69.3165%
-[Results Manager] (INFO)	(L*_SHA) MAE: 8.8659
-[Results Manager] (INFO)	(L*_SHA) RMSE: 11.6580
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.8521
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 62.0678%
+[Results Manager] (INFO)	(L*_SHA) MAE: 6.7109
+[Results Manager] (INFO)	(L*_SHA) RMSE: 11.3020
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd4...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 542 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -1038,7 +990,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd4...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1068,20 +1019,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 535 points, time range: 0.00s to 11335.00s (188.92 min)
 [Results Manager] (INFO)	Simulated signal: 7 points, time range: 0.00s to 17280.00s (288.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 11335.00s (188.92 min)
-[Results Manager] (INFO)	Real signal after clipping: 535 points
-[Results Manager] (INFO)	Simulated signal after clipping: 6 points
+[Results Manager] (INFO)	Using raw simulated signals: 7 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd4
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd4
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 51.8289
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.3132
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 66.5954%
-[Results Manager] (INFO)	(L*_SHA) MAE: 5.5110
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.2390
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 17.1103
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 66.9869%
+[Results Manager] (INFO)	(L*_SHA) MAE: 4.5188
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.4336
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd5...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 564 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -1094,7 +1042,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd5...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1118,27 +1065,23 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting SMC simulation...
 [VerificationManager] (INFO)	SMC simulation complete. Output saved to c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/resources/upp_results/GR3NV2_SIM2_out.txt
-[VerificationManager] (WARNING)	SMC returned non-zero exit code: 1
 [Results Manager] (INFO)	Analyzing GR3N Uppaal results...
 [Uppaal Results Manager] (INFO)	Parsed 1 temperature simulation runs
 [Results Manager] (INFO)	Successfully parsed temperature signals: 3 runs
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 557 points, time range: 0.00s to 14749.00s (245.82 min)
-[Results Manager] (INFO)	Simulated signal: 321 points, time range: 0.00s to 2160.00s (36.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 2160.00s (36.00 min)
-[Results Manager] (INFO)	Real signal after clipping: 177 points
-[Results Manager] (INFO)	Simulated signal after clipping: 321 points
+[Results Manager] (INFO)	Simulated signal: 4423 points, time range: 0.00s to 20700.00s (345.00 min)
+[Results Manager] (INFO)	Using raw simulated signals: 4423 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd5
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd5
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 40.5421
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 72.7971
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 79.5594%
-[Results Manager] (INFO)	(L*_SHA) MAE: 12.4234
-[Results Manager] (INFO)	(L*_SHA) RMSE: 14.0158
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 1161.0115
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 2763.7194%
+[Results Manager] (INFO)	(L*_SHA) MAE: 31.5952
+[Results Manager] (INFO)	(L*_SHA) RMSE: 40.1822
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd6...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 92 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -1151,7 +1094,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd6...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1181,20 +1123,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 89 points, time range: 0.00s to 1638.00s (27.30 min)
 [Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 7620.00s (127.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 1638.00s (27.30 min)
-[Results Manager] (INFO)	Real signal after clipping: 89 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 5 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd6
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd6
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 26.8932
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4551
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 38.8131%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.8002
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3619
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.6268
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 27.0194%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.5790
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.7682
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd7...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 568 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -1207,7 +1146,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd7...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1237,20 +1175,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 565 points, time range: 0.00s to 15836.00s (263.93 min)
 [Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 21780.00s (363.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 15836.00s (263.93 min)
-[Results Manager] (INFO)	Real signal after clipping: 565 points
-[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	Using raw simulated signals: 5 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd7
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd7
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6583
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4551
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 55.1123%
-[Results Manager] (INFO)	(L*_SHA) MAE: 6.7550
-[Results Manager] (INFO)	(L*_SHA) RMSE: 9.6062
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.0911
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 45.1936%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.2534
+[Results Manager] (INFO)	(L*_SHA) RMSE: 9.2684
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd8...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 169 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -1263,7 +1198,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd8...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1293,20 +1227,17 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 164 points, time range: 0.00s to 2675.00s (44.58 min)
 [Results Manager] (INFO)	Simulated signal: 5 points, time range: 0.00s to 8640.00s (144.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 2675.00s (44.58 min)
-[Results Manager] (INFO)	Real signal after clipping: 164 points
-[Results Manager] (INFO)	Simulated signal after clipping: 2 points
+[Results Manager] (INFO)	Using raw simulated signals: 5 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd8
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd8
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 25.3427
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 16.4551
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 35.0699%
-[Results Manager] (INFO)	(L*_SHA) MAE: 3.8002
-[Results Manager] (INFO)	(L*_SHA) RMSE: 7.3619
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 20.0911
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 20.7224%
+[Results Manager] (INFO)	(L*_SHA) MAE: 5.3017
+[Results Manager] (INFO)	(L*_SHA) RMSE: 7.7368
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Phase 1: Verifying trace compatibility for cd9...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Encoding GR3N trace with 352 events
 [UppaalModelGenerator] (DEBUG)	Event 0: time=0.0, name='W_ON', id=0
@@ -1319,7 +1250,6 @@
 [UppaalModelGenerator] (INFO)	Uppaal query file successfully created.
 [VerificationManager] (INFO)	Starting verification...
 [VerificationManager] (INFO)	Verification complete.
-[main] (INFO)	Phase 2: Generating full model with distributions for cd9...
 [UppaalModelGenerator] (INFO)	Starting Uppaal model generation...
 [UppaalModelGenerator] (INFO)	Loaded 3 flow conditions: {0: "Temp'==0.0", 1: "Temp'==10.0*t", 2: "Temp'==log(20.0*(t+1.0))"}
 [UppaalModelGenerator] (INFO)	Found 6 distributions in report: ['D_0', 'D_1', 'D_2', 'D_3', 'D_4', 'D_5']
@@ -1349,17 +1279,14 @@
 [Results Manager] (INFO)	DEBUG: len(sigs)=4, len(upp_sigs)=1, len(upp_sigs[0])=3
 [Results Manager] (INFO)	Real signal: 345 points, time range: 0.00s to 20652.00s (344.20 min)
 [Results Manager] (INFO)	Simulated signal: 7 points, time range: 0.00s to 26640.00s (444.00 min)
-[Results Manager] (INFO)	Clipped to minimum time range: 20652.00s (344.20 min)
-[Results Manager] (INFO)	Real signal after clipping: 345 points
-[Results Manager] (INFO)	Simulated signal after clipping: 4 points
+[Results Manager] (INFO)	Using raw simulated signals: 7 points (no interpolation)
 [Results Manager] (INFO)	DEBUG: Calling plotter with 3 signal pairs
 [Results Manager] (INFO)	Plot generated successfully for cd9
 [Results Manager] (INFO)	-----------------------------------
 [Results Manager] (INFO)	-> GR3N VALIDATION RESULTS FOR: cd9
 [Results Manager] (INFO)	REAL FINAL TEMPERATURE/METRIC: 36.6309
-[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 18.4706
-[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 49.5763%
-[Results Manager] (INFO)	(L*_SHA) MAE: 2.8828
-[Results Manager] (INFO)	(L*_SHA) RMSE: 6.5923
+[Results Manager] (INFO)	(L*_SHA) EST. TEMPERATURE/METRIC: 19.3623
+[Results Manager] (INFO)	(L*_SHA) TEMPERATURE ERROR: 47.1420%
+[Results Manager] (INFO)	(L*_SHA) MAE: 3.7813
+[Results Manager] (INFO)	(L*_SHA) RMSE: 6.7236
 [Results Manager] (INFO)	-----------------------------------
-[main] (INFO)	Done.

@@ -191,444 +191,444 @@ void set_vars(int event_id, int distr_id, int flow_id) {
     }
 }
 	</declaration>
-<location id="sha_id32" x="0" y="0">
-	<name x="0" y="-20">q_32</name>
+<location id="sha_id24" x="0" y="0">
+	<name x="0" y="-20">q_24</name>
 	<label kind="invariant" x="0" y="-30">Temp'==0.0</label>
 </location>
-<location id="sha_id23" x="300" y="0">
-	<name x="300" y="-20">q_23</name>
+<location id="sha_id32" x="300" y="0">
+	<name x="300" y="-20">q_32</name>
 	<label kind="invariant" x="300" y="-30">Temp'==0.0</label>
 </location>
-<location id="sha_id11" x="600" y="0">
-	<name x="600" y="-20">q_11</name>
+<location id="sha_id35" x="600" y="0">
+	<name x="600" y="-20">q_35</name>
 	<label kind="invariant" x="600" y="-30">Temp'==0.0</label>
 </location>
-<location id="sha_id6" x="900" y="0">
-	<name x="900" y="-20">q_6</name>
-	<label kind="invariant" x="900" y="-30">Temp'==log(20.0*(t+1.0))</label>
+<location id="sha_id36" x="900" y="0">
+	<name x="900" y="-20">q_36</name>
+	<label kind="invariant" x="900" y="-30">Temp'==0.0</label>
 </location>
-<location id="sha_id12" x="0" y="300">
-	<name x="0" y="280">q_12</name>
-	<label kind="invariant" x="0" y="270">Temp'==log(20.0*(t+1.0))</label>
+<location id="sha_id3" x="0" y="300">
+	<name x="0" y="280">q_3</name>
+	<label kind="invariant" x="0" y="270">Temp'==0.0</label>
 </location>
-<location id="sha_id19" x="300" y="300">
-	<name x="300" y="280">q_19</name>
+<location id="sha_id10" x="300" y="300">
+	<name x="300" y="280">q_10</name>
 	<label kind="invariant" x="300" y="270">Temp'==0.0</label>
 </location>
-<location id="sha_id24" x="600" y="300">
-	<name x="600" y="280">q_24</name>
+<location id="sha_id9" x="600" y="300">
+	<name x="600" y="280">q_9</name>
 	<label kind="invariant" x="600" y="270">Temp'==0.0</label>
 </location>
-<location id="sha_id25" x="900" y="300">
-	<name x="900" y="280">q_25</name>
-	<label kind="invariant" x="900" y="270">Temp'==0.0</label>
+<location id="sha_id31" x="900" y="300">
+	<name x="900" y="280">q_31</name>
+	<label kind="invariant" x="900" y="270">Temp'==log(20.0*(t+1.0))</label>
 </location>
-<location id="sha_id1" x="0" y="600">
-	<name x="0" y="580">q_1</name>
-	<label kind="invariant" x="0" y="570">Temp'==0.0</label>
+<location id="sha_id6" x="0" y="600">
+	<name x="0" y="580">q_6</name>
+	<label kind="invariant" x="0" y="570">Temp'==log(20.0*(t+1.0))</label>
 </location>
-<location id="sha_id35" x="300" y="600">
-	<name x="300" y="580">q_35</name>
-	<label kind="invariant" x="300" y="570">Temp'==0.0</label>
+<location id="sha_id12" x="300" y="600">
+	<name x="300" y="580">q_12</name>
+	<label kind="invariant" x="300" y="570">Temp'==log(20.0*(t+1.0))</label>
 </location>
-<location id="sha_id26" x="600" y="600">
-	<name x="600" y="580">q_26</name>
-	<label kind="invariant" x="600" y="570">Temp'==log(20.0*(t+1.0))</label>
+<location id="sha_id33" x="600" y="600">
+	<name x="600" y="580">q_33</name>
+	<label kind="invariant" x="600" y="570">Temp'==0.0</label>
 </location>
-<location id="sha_id28" x="900" y="600">
-	<name x="900" y="580">q_28</name>
+<location id="sha_id17" x="900" y="600">
+	<name x="900" y="580">q_17</name>
 	<label kind="invariant" x="900" y="570">Temp'==0.0</label>
 </location>
-<location id="sha_id9" x="0" y="900">
-	<name x="0" y="880">q_9</name>
+<location id="sha_id999" x="0" y="900">
+	<name x="0" y="880">__init__</name>
 	<label kind="invariant" x="0" y="870">Temp'==0.0</label>
 </location>
-<location id="sha_id16" x="300" y="900">
-	<name x="300" y="880">q_16</name>
+<location id="sha_id2" x="300" y="900">
+	<name x="300" y="880">q_2</name>
 	<label kind="invariant" x="300" y="870">Temp'==0.0</label>
 </location>
-<location id="sha_id31" x="600" y="900">
-	<name x="600" y="880">q_31</name>
-	<label kind="invariant" x="600" y="870">Temp'==log(20.0*(t+1.0))</label>
+<location id="sha_id28" x="600" y="900">
+	<name x="600" y="880">q_28</name>
+	<label kind="invariant" x="600" y="870">Temp'==0.0</label>
 </location>
-<location id="sha_id0" x="900" y="900">
-	<name x="900" y="880">q_0</name>
+<location id="sha_id8" x="900" y="900">
+	<name x="900" y="880">q_8</name>
 	<label kind="invariant" x="900" y="870">Temp'==0.0</label>
 </location>
-<location id="sha_id4" x="0" y="1200">
-	<name x="0" y="1180">q_4</name>
+<location id="sha_id11" x="0" y="1200">
+	<name x="0" y="1180">q_11</name>
 	<label kind="invariant" x="0" y="1170">Temp'==0.0</label>
 </location>
-<location id="sha_id13" x="300" y="1200">
-	<name x="300" y="1180">q_13</name>
+<location id="sha_id14" x="300" y="1200">
+	<name x="300" y="1180">q_14</name>
 	<label kind="invariant" x="300" y="1170">Temp'==0.0</label>
 </location>
-<location id="sha_id7" x="600" y="1200">
-	<name x="600" y="1180">q_7</name>
-	<label kind="invariant" x="600" y="1170">Temp'==0.0</label>
+<location id="sha_id26" x="600" y="1200">
+	<name x="600" y="1180">q_26</name>
+	<label kind="invariant" x="600" y="1170">Temp'==log(20.0*(t+1.0))</label>
 </location>
-<location id="sha_id27" x="900" y="1200">
-	<name x="900" y="1180">q_27</name>
+<location id="sha_id19" x="900" y="1200">
+	<name x="900" y="1180">q_19</name>
 	<label kind="invariant" x="900" y="1170">Temp'==0.0</label>
 </location>
-<location id="sha_id30" x="0" y="1500">
-	<name x="0" y="1480">q_30</name>
+<location id="sha_id15" x="0" y="1500">
+	<name x="0" y="1480">q_15</name>
 	<label kind="invariant" x="0" y="1470">Temp'==0.0</label>
 </location>
-<location id="sha_id17" x="300" y="1500">
-	<name x="300" y="1480">q_17</name>
+<location id="sha_id20" x="300" y="1500">
+	<name x="300" y="1480">q_20</name>
 	<label kind="invariant" x="300" y="1470">Temp'==0.0</label>
 </location>
-<location id="sha_id10" x="600" y="1500">
-	<name x="600" y="1480">q_10</name>
+<location id="sha_id30" x="600" y="1500">
+	<name x="600" y="1480">q_30</name>
 	<label kind="invariant" x="600" y="1470">Temp'==0.0</label>
 </location>
-<location id="sha_id29" x="900" y="1500">
-	<name x="900" y="1480">q_29</name>
+<location id="sha_id25" x="900" y="1500">
+	<name x="900" y="1480">q_25</name>
 	<label kind="invariant" x="900" y="1470">Temp'==0.0</label>
 </location>
-<location id="sha_id36" x="0" y="1800">
-	<name x="0" y="1780">q_36</name>
+<location id="sha_id16" x="0" y="1800">
+	<name x="0" y="1780">q_16</name>
 	<label kind="invariant" x="0" y="1770">Temp'==0.0</label>
 </location>
-<location id="sha_id3" x="300" y="1800">
-	<name x="300" y="1780">q_3</name>
+<location id="sha_id22" x="300" y="1800">
+	<name x="300" y="1780">q_22</name>
 	<label kind="invariant" x="300" y="1770">Temp'==0.0</label>
 </location>
-<location id="sha_id14" x="600" y="1800">
-	<name x="600" y="1780">q_14</name>
-	<label kind="invariant" x="600" y="1770">Temp'==0.0</label>
+<location id="sha_id37" x="600" y="1800">
+	<name x="600" y="1780">q_37</name>
+	<label kind="invariant" x="600" y="1770">Temp'==log(20.0*(t+1.0))</label>
 </location>
-<location id="sha_id15" x="900" y="1800">
-	<name x="900" y="1780">q_15</name>
+<location id="sha_id4" x="900" y="1800">
+	<name x="900" y="1780">q_4</name>
 	<label kind="invariant" x="900" y="1770">Temp'==0.0</label>
 </location>
-<location id="sha_id21" x="0" y="2100">
-	<name x="0" y="2080">q_21</name>
+<location id="sha_id5" x="0" y="2100">
+	<name x="0" y="2080">q_5</name>
 	<label kind="invariant" x="0" y="2070">Temp'==0.0</label>
 </location>
-<location id="sha_id34" x="300" y="2100">
-	<name x="300" y="2080">q_34</name>
-	<label kind="invariant" x="300" y="2070">Temp'==log(20.0*(t+1.0))</label>
+<location id="sha_id13" x="300" y="2100">
+	<name x="300" y="2080">q_13</name>
+	<label kind="invariant" x="300" y="2070">Temp'==0.0</label>
 </location>
-<location id="sha_id18" x="600" y="2100">
-	<name x="600" y="2080">q_18</name>
+<location id="sha_id29" x="600" y="2100">
+	<name x="600" y="2080">q_29</name>
 	<label kind="invariant" x="600" y="2070">Temp'==0.0</label>
 </location>
-<location id="sha_id37" x="900" y="2100">
-	<name x="900" y="2080">q_37</name>
-	<label kind="invariant" x="900" y="2070">Temp'==log(20.0*(t+1.0))</label>
+<location id="sha_id21" x="900" y="2100">
+	<name x="900" y="2080">q_21</name>
+	<label kind="invariant" x="900" y="2070">Temp'==0.0</label>
 </location>
-<location id="sha_id20" x="0" y="2400">
-	<name x="0" y="2380">q_20</name>
-	<label kind="invariant" x="0" y="2370">Temp'==0.0</label>
+<location id="sha_id34" x="0" y="2400">
+	<name x="0" y="2380">q_34</name>
+	<label kind="invariant" x="0" y="2370">Temp'==log(20.0*(t+1.0))</label>
 </location>
-<location id="sha_id2" x="300" y="2400">
-	<name x="300" y="2380">q_2</name>
+<location id="sha_id23" x="300" y="2400">
+	<name x="300" y="2380">q_23</name>
 	<label kind="invariant" x="300" y="2370">Temp'==0.0</label>
 </location>
-<location id="sha_id8" x="600" y="2400">
-	<name x="600" y="2380">q_8</name>
+<location id="sha_id1" x="600" y="2400">
+	<name x="600" y="2380">q_1</name>
 	<label kind="invariant" x="600" y="2370">Temp'==0.0</label>
 </location>
-<location id="sha_id5" x="900" y="2400">
-	<name x="900" y="2380">q_5</name>
+<location id="sha_id7" x="900" y="2400">
+	<name x="900" y="2380">q_7</name>
 	<label kind="invariant" x="900" y="2370">Temp'==0.0</label>
 </location>
-<location id="sha_id22" x="0" y="2700">
-	<name x="0" y="2680">q_22</name>
+<location id="sha_id18" x="0" y="2700">
+	<name x="0" y="2680">q_18</name>
 	<label kind="invariant" x="0" y="2670">Temp'==0.0</label>
 </location>
-<location id="sha_id33" x="300" y="2700">
-	<name x="300" y="2680">q_33</name>
+<location id="sha_id0" x="300" y="2700">
+	<name x="300" y="2680">q_0</name>
 	<label kind="invariant" x="300" y="2670">Temp'==0.0</label>
 </location>
-<location id="sha_id999" x="600" y="2700">
-	<name x="600" y="2680">__init__</name>
+<location id="sha_id27" x="600" y="2700">
+	<name x="600" y="2680">q_27</name>
 	<label kind="invariant" x="600" y="2670">Temp'==0.0</label>
 </location>
 
 	<init ref="sha_id999"/>
 <transition>
-	<source ref="sha_id10"/>
-	<target ref="sha_id27"/>
-	<label kind="synchronisation" x="750.0" y="1350.0">a__0_100?</label>
-	<label kind="assignment" x="750.0" y="1365.0">set_vars(2, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id6"/>
-	<target ref="sha_id7"/>
-	<label kind="synchronisation" x="750.0" y="600.0">W_OFF?</label>
-	<label kind="assignment" x="750.0" y="615.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id34"/>
-	<target ref="sha_id35"/>
-	<label kind="synchronisation" x="300.0" y="1350.0">a__100_200?</label>
-	<label kind="assignment" x="300.0" y="1365.0">set_vars(3, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id2"/>
-	<target ref="sha_id6"/>
-	<label kind="synchronisation" x="600.0" y="1200.0">a__0_100?</label>
-	<label kind="assignment" x="600.0" y="1215.0">set_vars(2, 2, 2)</label>
-</transition><transition>
 	<source ref="sha_id21"/>
-	<target ref="sha_id22"/>
-	<label kind="synchronisation" x="0.0" y="2400.0">a__0_100?</label>
-	<label kind="assignment" x="0.0" y="2415.0">set_vars(2, 7, 0)</label>
+	<target ref="sha_id19"/>
+	<label kind="synchronisation" x="900.0" y="1650.0">W_ON?</label>
+	<label kind="assignment" x="900.0" y="1665.0">set_vars(0, 6, 0)</label>
 </transition><transition>
-	<source ref="sha_id36"/>
-	<target ref="sha_id24"/>
-	<label kind="synchronisation" x="300.0" y="1050.0">W_ON?</label>
-	<label kind="assignment" x="300.0" y="1065.0">set_vars(0, 3, 0)</label>
+	<source ref="sha_id27"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="750.0" y="1350.0">a__100_200?</label>
+	<label kind="assignment" x="750.0" y="1365.0">set_vars(3, 3, 0)</label>
 </transition><transition>
 	<source ref="sha_id11"/>
 	<target ref="sha_id12"/>
-	<label kind="synchronisation" x="300.0" y="150.0">W_ON?</label>
-	<label kind="assignment" x="300.0" y="165.0">set_vars(0, 2, 2)</label>
-</transition><transition>
-	<source ref="sha_id33"/>
-	<target ref="sha_id33"/>
-	<label kind="synchronisation" x="300.0" y="2700.0">W_ON?</label>
-	<label kind="assignment" x="300.0" y="2715.0">set_vars(0, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id2"/>
-	<target ref="sha_id3"/>
-	<label kind="synchronisation" x="300.0" y="2100.0">W_OFF?</label>
-	<label kind="assignment" x="300.0" y="2115.0">set_vars(1, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id15"/>
-	<target ref="sha_id16"/>
-	<label kind="synchronisation" x="600.0" y="1350.0">W_ON?</label>
-	<label kind="assignment" x="600.0" y="1365.0">set_vars(0, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id29"/>
-	<target ref="sha_id30"/>
-	<label kind="synchronisation" x="450.0" y="1500.0">a__100_200?</label>
-	<label kind="assignment" x="450.0" y="1515.0">set_vars(3, 1, 0)</label>
-</transition><transition>
-	<source ref="sha_id23"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="150.0" y="900.0">W_OFF?</label>
-	<label kind="assignment" x="150.0" y="915.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id1"/>
-	<target ref="sha_id2"/>
-	<label kind="synchronisation" x="150.0" y="1500.0">a__100_200?</label>
-	<label kind="assignment" x="150.0" y="1515.0">set_vars(3, 1, 0)</label>
-</transition><transition>
-	<source ref="sha_id33"/>
-	<target ref="sha_id5"/>
-	<label kind="synchronisation" x="600.0" y="2550.0">W_ON?</label>
-	<label kind="assignment" x="600.0" y="2565.0">set_vars(0, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id32"/>
-	<target ref="sha_id33"/>
-	<label kind="synchronisation" x="150.0" y="1350.0">a__100_200?</label>
-	<label kind="assignment" x="150.0" y="1365.0">set_vars(3, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id36"/>
-	<target ref="sha_id37"/>
-	<label kind="synchronisation" x="450.0" y="1950.0">a__100_200?</label>
-	<label kind="assignment" x="450.0" y="1965.0">set_vars(3, 2, 2)</label>
-</transition><transition>
-	<source ref="sha_id19"/>
-	<target ref="sha_id20"/>
-	<label kind="synchronisation" x="150.0" y="1350.0">a__0_100?</label>
-	<label kind="assignment" x="150.0" y="1365.0">set_vars(2, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id28"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="450.0" y="1200.0">a__0_100?</label>
-	<label kind="assignment" x="450.0" y="1215.0">set_vars(2, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id36"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="0.0" y="1800.0">W_OFF?</label>
-	<label kind="assignment" x="0.0" y="1815.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id35"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="150.0" y="1200.0">a__100_200?</label>
-	<label kind="assignment" x="150.0" y="1215.0">set_vars(3, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id7"/>
-	<target ref="sha_id23"/>
-	<label kind="synchronisation" x="450.0" y="600.0">W_ON?</label>
-	<label kind="assignment" x="450.0" y="615.0">set_vars(0, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id37"/>
-	<target ref="sha_id37"/>
-	<label kind="synchronisation" x="900.0" y="2100.0">a__0_100?</label>
-	<label kind="assignment" x="900.0" y="2115.0">set_vars(2, 2, 2)</label>
-</transition><transition>
-	<source ref="sha_id25"/>
-	<target ref="sha_id26"/>
-	<label kind="synchronisation" x="750.0" y="450.0">a__0_100?</label>
-	<label kind="assignment" x="750.0" y="465.0">set_vars(2, 2, 2)</label>
-</transition><transition>
-	<source ref="sha_id35"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="150.0" y="1200.0">a__0_100?</label>
-	<label kind="assignment" x="150.0" y="1215.0">set_vars(2, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id33"/>
-	<target ref="sha_id34"/>
-	<label kind="synchronisation" x="300.0" y="2400.0">a__0_100?</label>
-	<label kind="assignment" x="300.0" y="2415.0">set_vars(2, 2, 2)</label>
-</transition><transition>
-	<source ref="sha_id26"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="300.0" y="1200.0">W_OFF?</label>
-	<label kind="assignment" x="300.0" y="1215.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id35"/>
-	<target ref="sha_id28"/>
-	<label kind="synchronisation" x="600.0" y="600.0">a__100_200?</label>
-	<label kind="assignment" x="600.0" y="615.0">set_vars(3, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id18"/>
-	<target ref="sha_id21"/>
-	<label kind="synchronisation" x="300.0" y="2100.0">W_OFF?</label>
-	<label kind="assignment" x="300.0" y="2115.0">set_vars(1, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id0"/>
-	<target ref="sha_id1"/>
-	<label kind="synchronisation" x="450.0" y="750.0">a__0_100?</label>
-	<label kind="assignment" x="450.0" y="765.0">set_vars(2, 1, 0)</label>
-</transition><transition>
-	<source ref="sha_id6"/>
-	<target ref="sha_id8"/>
-	<label kind="synchronisation" x="750.0" y="1200.0">a__100_200?</label>
-	<label kind="assignment" x="750.0" y="1215.0">set_vars(3, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id24"/>
-	<target ref="sha_id25"/>
-	<label kind="synchronisation" x="750.0" y="300.0">a__100_200?</label>
-	<label kind="assignment" x="750.0" y="315.0">set_vars(3, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id21"/>
-	<target ref="sha_id19"/>
-	<label kind="synchronisation" x="150.0" y="1200.0">W_ON?</label>
-	<label kind="assignment" x="150.0" y="1215.0">set_vars(0, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id36"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="0.0" y="1800.0">W_ON?</label>
-	<label kind="assignment" x="0.0" y="1815.0">set_vars(0, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id37"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="450.0" y="1950.0">W_OFF?</label>
-	<label kind="assignment" x="450.0" y="1965.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id12"/>
-	<target ref="sha_id13"/>
-	<label kind="synchronisation" x="150.0" y="750.0">a__0_100?</label>
-	<label kind="assignment" x="150.0" y="765.0">set_vars(2, 5, 0)</label>
-</transition><transition>
-	<source ref="sha_id14"/>
-	<target ref="sha_id15"/>
-	<label kind="synchronisation" x="750.0" y="1800.0">W_OFF?</label>
-	<label kind="assignment" x="750.0" y="1815.0">set_vars(1, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id33"/>
-	<target ref="sha_id32"/>
-	<label kind="synchronisation" x="150.0" y="1350.0">W_ON?</label>
-	<label kind="assignment" x="150.0" y="1365.0">set_vars(0, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id8"/>
-	<target ref="sha_id9"/>
-	<label kind="synchronisation" x="300.0" y="1650.0">a__0_100?</label>
-	<label kind="assignment" x="300.0" y="1665.0">set_vars(2, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id4"/>
-	<target ref="sha_id33"/>
-	<label kind="synchronisation" x="150.0" y="1950.0">W_OFF?</label>
-	<label kind="assignment" x="150.0" y="1965.0">set_vars(1, 0, 0)</label>
+	<label kind="synchronisation" x="150.0" y="900.0">W_ON?</label>
+	<label kind="assignment" x="150.0" y="915.0">set_vars(0, 2, 2)</label>
 </transition><transition>
 	<source ref="sha_id3"/>
 	<target ref="sha_id4"/>
-	<label kind="synchronisation" x="150.0" y="1500.0">W_ON?</label>
-	<label kind="assignment" x="150.0" y="1515.0">set_vars(0, 0, 0)</label>
+	<label kind="synchronisation" x="450.0" y="1050.0">W_ON?</label>
+	<label kind="assignment" x="450.0" y="1065.0">set_vars(0, 0, 0)</label>
 </transition><transition>
-	<source ref="sha_id24"/>
+	<source ref="sha_id37"/>
+	<target ref="sha_id37"/>
+	<label kind="synchronisation" x="600.0" y="1800.0">a__0_100?</label>
+	<label kind="assignment" x="600.0" y="1815.0">set_vars(2, 2, 2)</label>
+</transition><transition>
+	<source ref="sha_id0"/>
+	<target ref="sha_id1"/>
+	<label kind="synchronisation" x="450.0" y="2550.0">a__0_100?</label>
+	<label kind="assignment" x="450.0" y="2565.0">set_vars(2, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id2"/>
+	<target ref="sha_id3"/>
+	<label kind="synchronisation" x="150.0" y="600.0">W_OFF?</label>
+	<label kind="assignment" x="150.0" y="615.0">set_vars(1, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id36"/>
 	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="300.0" y="1050.0">W_OFF?</label>
-	<label kind="assignment" x="300.0" y="1065.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id20"/>
-	<target ref="sha_id21"/>
-	<label kind="synchronisation" x="0.0" y="2250.0">a__100_200?</label>
-	<label kind="assignment" x="0.0" y="2265.0">set_vars(3, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id16"/>
-	<target ref="sha_id17"/>
-	<label kind="synchronisation" x="300.0" y="1200.0">a__0_100?</label>
-	<label kind="assignment" x="300.0" y="1215.0">set_vars(2, 6, 0)</label>
-</transition><transition>
-	<source ref="sha_id33"/>
-	<target ref="sha_id33"/>
-	<label kind="synchronisation" x="300.0" y="2700.0">W_OFF?</label>
-	<label kind="assignment" x="300.0" y="2715.0">set_vars(1, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id9"/>
-	<target ref="sha_id10"/>
-	<label kind="synchronisation" x="300.0" y="1200.0">a__100_200?</label>
-	<label kind="assignment" x="300.0" y="1215.0">set_vars(3, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id10"/>
-	<target ref="sha_id11"/>
-	<label kind="synchronisation" x="600.0" y="750.0">W_OFF?</label>
-	<label kind="assignment" x="600.0" y="765.0">set_vars(1, 4, 0)</label>
+	<label kind="synchronisation" x="900.0" y="0.0">W_OFF?</label>
+	<label kind="assignment" x="900.0" y="15.0">set_vars(1, 3, 0)</label>
 </transition><transition>
 	<source ref="sha_id31"/>
 	<target ref="sha_id33"/>
-	<label kind="synchronisation" x="450.0" y="1800.0">W_OFF?</label>
-	<label kind="assignment" x="450.0" y="1815.0">set_vars(1, 0, 0)</label>
-</transition><transition>
-	<source ref="sha_id22"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="0.0" y="2250.0">W_OFF?</label>
-	<label kind="assignment" x="0.0" y="2265.0">set_vars(1, 3, 0)</label>
+	<label kind="synchronisation" x="750.0" y="450.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="465.0">set_vars(1, 0, 0)</label>
 </transition><transition>
 	<source ref="sha_id36"/>
-	<target ref="sha_id35"/>
-	<label kind="synchronisation" x="150.0" y="1200.0">a__0_100?</label>
-	<label kind="assignment" x="150.0" y="1215.0">set_vars(2, 3, 0)</label>
+	<target ref="sha_id37"/>
+	<label kind="synchronisation" x="750.0" y="900.0">a__100_200?</label>
+	<label kind="assignment" x="750.0" y="915.0">set_vars(3, 2, 2)</label>
 </transition><transition>
 	<source ref="sha_id17"/>
 	<target ref="sha_id18"/>
-	<label kind="synchronisation" x="450.0" y="1800.0">a__100_200?</label>
-	<label kind="assignment" x="450.0" y="1815.0">set_vars(3, 6, 0)</label>
+	<label kind="synchronisation" x="450.0" y="1650.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="1665.0">set_vars(3, 6, 0)</label>
 </transition><transition>
-	<source ref="sha_id30"/>
-	<target ref="sha_id31"/>
-	<label kind="synchronisation" x="300.0" y="1200.0">a__0_100?</label>
-	<label kind="assignment" x="300.0" y="1215.0">set_vars(2, 2, 2)</label>
-</transition><transition>
-	<source ref="sha_id13"/>
-	<target ref="sha_id14"/>
-	<label kind="synchronisation" x="450.0" y="1500.0">a__100_200?</label>
-	<label kind="assignment" x="450.0" y="1515.0">set_vars(3, 4, 0)</label>
-</transition><transition>
-	<source ref="sha_id27"/>
-	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="450.0" y="1500.0">W_OFF?</label>
-	<label kind="assignment" x="450.0" y="1515.0">set_vars(1, 3, 0)</label>
-</transition><transition>
-	<source ref="sha_id999"/>
-	<target ref="sha_id0"/>
-	<label kind="synchronisation" x="750.0" y="1800.0">W_ON?</label>
-	<label kind="assignment" x="750.0" y="1815.0">set_vars(0, 0, 0)</label>
+	<source ref="sha_id33"/>
+	<target ref="sha_id34"/>
+	<label kind="synchronisation" x="300.0" y="1500.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="1515.0">set_vars(2, 2, 2)</label>
 </transition><transition>
 	<source ref="sha_id5"/>
 	<target ref="sha_id29"/>
-	<label kind="synchronisation" x="900.0" y="1950.0">a__0_100?</label>
-	<label kind="assignment" x="900.0" y="1965.0">set_vars(2, 0, 0)</label>
+	<label kind="synchronisation" x="300.0" y="2100.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="2115.0">set_vars(2, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id29"/>
+	<target ref="sha_id30"/>
+	<label kind="synchronisation" x="600.0" y="1800.0">a__100_200?</label>
+	<label kind="assignment" x="600.0" y="1815.0">set_vars(3, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id32"/>
+	<target ref="sha_id33"/>
+	<label kind="synchronisation" x="450.0" y="300.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="315.0">set_vars(3, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id1"/>
+	<target ref="sha_id2"/>
+	<label kind="synchronisation" x="450.0" y="1650.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="1665.0">set_vars(3, 1, 0)</label>
+</transition><transition>
+	<source ref="sha_id30"/>
+	<target ref="sha_id31"/>
+	<label kind="synchronisation" x="750.0" y="900.0">a__0_100?</label>
+	<label kind="assignment" x="750.0" y="915.0">set_vars(2, 2, 2)</label>
+</transition><transition>
+	<source ref="sha_id35"/>
+	<target ref="sha_id28"/>
+	<label kind="synchronisation" x="600.0" y="450.0">a__100_200?</label>
+	<label kind="assignment" x="600.0" y="465.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id34"/>
+	<target ref="sha_id35"/>
+	<label kind="synchronisation" x="300.0" y="1200.0">a__100_200?</label>
+	<label kind="assignment" x="300.0" y="1215.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id7"/>
+	<target ref="sha_id23"/>
+	<label kind="synchronisation" x="600.0" y="2400.0">W_ON?</label>
+	<label kind="assignment" x="600.0" y="2415.0">set_vars(0, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id26"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="750.0" y="600.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="615.0">set_vars(1, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id4"/>
+	<target ref="sha_id33"/>
+	<label kind="synchronisation" x="750.0" y="1200.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="1215.0">set_vars(1, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id6"/>
+	<target ref="sha_id8"/>
+	<label kind="synchronisation" x="450.0" y="750.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="765.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id6"/>
+	<target ref="sha_id7"/>
+	<label kind="synchronisation" x="450.0" y="1500.0">W_OFF?</label>
+	<label kind="assignment" x="450.0" y="1515.0">set_vars(1, 3, 0)</label>
 </transition><transition>
 	<source ref="sha_id27"/>
 	<target ref="sha_id36"/>
-	<label kind="synchronisation" x="450.0" y="1500.0">a__100_200?</label>
-	<label kind="assignment" x="450.0" y="1515.0">set_vars(3, 3, 0)</label>
+	<label kind="synchronisation" x="750.0" y="1350.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="1365.0">set_vars(1, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id25"/>
+	<target ref="sha_id26"/>
+	<label kind="synchronisation" x="750.0" y="1350.0">a__0_100?</label>
+	<label kind="assignment" x="750.0" y="1365.0">set_vars(2, 2, 2)</label>
+</transition><transition>
+	<source ref="sha_id28"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="750.0" y="450.0">a__0_100?</label>
+	<label kind="assignment" x="750.0" y="465.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id33"/>
+	<target ref="sha_id33"/>
+	<label kind="synchronisation" x="600.0" y="600.0">W_OFF?</label>
+	<label kind="assignment" x="600.0" y="615.0">set_vars(1, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id12"/>
+	<target ref="sha_id13"/>
+	<label kind="synchronisation" x="300.0" y="1350.0">a__0_100?</label>
+	<label kind="assignment" x="300.0" y="1365.0">set_vars(2, 5, 0)</label>
+</transition><transition>
+	<source ref="sha_id24"/>
+	<target ref="sha_id25"/>
+	<label kind="synchronisation" x="450.0" y="750.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="765.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id13"/>
+	<target ref="sha_id14"/>
+	<label kind="synchronisation" x="300.0" y="1650.0">a__100_200?</label>
+	<label kind="assignment" x="300.0" y="1665.0">set_vars(3, 4, 0)</label>
+</transition><transition>
+	<source ref="sha_id19"/>
+	<target ref="sha_id20"/>
+	<label kind="synchronisation" x="600.0" y="1350.0">a__0_100?</label>
+	<label kind="assignment" x="600.0" y="1365.0">set_vars(2, 6, 0)</label>
+</transition><transition>
+	<source ref="sha_id2"/>
+	<target ref="sha_id6"/>
+	<label kind="synchronisation" x="150.0" y="750.0">a__0_100?</label>
+	<label kind="assignment" x="150.0" y="765.0">set_vars(2, 2, 2)</label>
+</transition><transition>
+	<source ref="sha_id23"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="600.0" y="1200.0">W_OFF?</label>
+	<label kind="assignment" x="600.0" y="1215.0">set_vars(1, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id36"/>
+	<target ref="sha_id24"/>
+	<label kind="synchronisation" x="450.0" y="0.0">W_ON?</label>
+	<label kind="assignment" x="450.0" y="15.0">set_vars(0, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id24"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="450.0" y="0.0">W_OFF?</label>
+	<label kind="assignment" x="450.0" y="15.0">set_vars(1, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id36"/>
+	<target ref="sha_id35"/>
+	<label kind="synchronisation" x="750.0" y="0.0">a__0_100?</label>
+	<label kind="assignment" x="750.0" y="15.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id20"/>
+	<target ref="sha_id21"/>
+	<label kind="synchronisation" x="600.0" y="1800.0">a__100_200?</label>
+	<label kind="assignment" x="600.0" y="1815.0">set_vars(3, 6, 0)</label>
+</transition><transition>
+	<source ref="sha_id35"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="750.0" y="0.0">a__0_100?</label>
+	<label kind="assignment" x="750.0" y="15.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id10"/>
+	<target ref="sha_id11"/>
+	<label kind="synchronisation" x="150.0" y="750.0">W_OFF?</label>
+	<label kind="assignment" x="150.0" y="765.0">set_vars(1, 4, 0)</label>
+</transition><transition>
+	<source ref="sha_id35"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="750.0" y="0.0">a__100_200?</label>
+	<label kind="assignment" x="750.0" y="15.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id18"/>
+	<target ref="sha_id21"/>
+	<label kind="synchronisation" x="450.0" y="2400.0">W_OFF?</label>
+	<label kind="assignment" x="450.0" y="2415.0">set_vars(1, 6, 0)</label>
+</transition><transition>
+	<source ref="sha_id15"/>
+	<target ref="sha_id16"/>
+	<label kind="synchronisation" x="0.0" y="1650.0">W_ON?</label>
+	<label kind="assignment" x="0.0" y="1665.0">set_vars(0, 6, 0)</label>
+</transition><transition>
+	<source ref="sha_id8"/>
+	<target ref="sha_id9"/>
+	<label kind="synchronisation" x="750.0" y="600.0">a__0_100?</label>
+	<label kind="assignment" x="750.0" y="615.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id9"/>
+	<target ref="sha_id10"/>
+	<label kind="synchronisation" x="450.0" y="300.0">a__100_200?</label>
+	<label kind="assignment" x="450.0" y="315.0">set_vars(3, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id36"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="900.0" y="0.0">W_ON?</label>
+	<label kind="assignment" x="900.0" y="15.0">set_vars(0, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id33"/>
+	<target ref="sha_id5"/>
+	<label kind="synchronisation" x="300.0" y="1350.0">W_ON?</label>
+	<label kind="assignment" x="300.0" y="1365.0">set_vars(0, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id22"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="600.0" y="900.0">W_OFF?</label>
+	<label kind="assignment" x="600.0" y="915.0">set_vars(1, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id16"/>
+	<target ref="sha_id17"/>
+	<label kind="synchronisation" x="450.0" y="1200.0">a__0_100?</label>
+	<label kind="assignment" x="450.0" y="1215.0">set_vars(2, 6, 0)</label>
+</transition><transition>
+	<source ref="sha_id999"/>
+	<target ref="sha_id0"/>
+	<label kind="synchronisation" x="150.0" y="1800.0">W_ON?</label>
+	<label kind="assignment" x="150.0" y="1815.0">set_vars(0, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id37"/>
+	<target ref="sha_id36"/>
+	<label kind="synchronisation" x="750.0" y="900.0">W_OFF?</label>
+	<label kind="assignment" x="750.0" y="915.0">set_vars(1, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id21"/>
+	<target ref="sha_id22"/>
+	<label kind="synchronisation" x="600.0" y="1950.0">a__0_100?</label>
+	<label kind="assignment" x="600.0" y="1965.0">set_vars(2, 7, 0)</label>
+</transition><transition>
+	<source ref="sha_id10"/>
+	<target ref="sha_id27"/>
+	<label kind="synchronisation" x="450.0" y="1500.0">a__0_100?</label>
+	<label kind="assignment" x="450.0" y="1515.0">set_vars(2, 3, 0)</label>
+</transition><transition>
+	<source ref="sha_id33"/>
+	<target ref="sha_id33"/>
+	<label kind="synchronisation" x="600.0" y="600.0">W_ON?</label>
+	<label kind="assignment" x="600.0" y="615.0">set_vars(0, 0, 0)</label>
+</transition><transition>
+	<source ref="sha_id14"/>
+	<target ref="sha_id15"/>
+	<label kind="synchronisation" x="150.0" y="1350.0">W_OFF?</label>
+	<label kind="assignment" x="150.0" y="1365.0">set_vars(1, 6, 0)</label>
+</transition><transition>
+	<source ref="sha_id33"/>
+	<target ref="sha_id32"/>
+	<label kind="synchronisation" x="450.0" y="300.0">W_ON?</label>
+	<label kind="assignment" x="450.0" y="315.0">set_vars(0, 0, 0)</label>
 </transition>
 </template>
 

@@ -2,11 +2,11 @@ Options for the verification:
   Generating no trace
   Search order is breadth first
   Using conservative space optimisation
-  Seed is 1768231833
+  Seed is 1770192972
   State space representation uses minimal constraint systems with future testing
   Using HashMap + Compress integers for discrete state storage
 
 Verifying formula 1 at c:/Users/Legion/ownCloud/Master Teza Politecnico/Maybe Final/ORIGINALPOW/PowModel_Learning-master/resources/Validation/Models/GR3N_SIM_2.q:1
  -- Formula is satisfied.
 m_1.Temp:
-[0]: (0,0) (144.4669854,0) (144.4669854,66.09548861550645) (405.4570656166666,66.09548861550645) (405.4570656166666,83.79351195089284) (444,83.79351195089284)
+[0]: (0,0) (144.4669854,0) (144.4669854,50.99731599298465) (405.4570656166666,50.99731599298465) (405.4570656166666,60.7902125000473) (444,60.7902125000473)
